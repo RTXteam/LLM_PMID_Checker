@@ -1,0 +1,7 @@
+# Create with:  bash scripts/00_make_env.sh
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip

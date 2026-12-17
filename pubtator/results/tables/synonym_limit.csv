@@ -1,0 +1,6 @@
+names_per_node_at_most,both_entities_found,mean_names_in_prompt,most_names_in_prompt
+40,77.16,50.48,80
+100,77.42,72.79,200
+200,77.43,93.6,400
+500,77.43,125.43,1000
+no limit,77.43,166.55,5771

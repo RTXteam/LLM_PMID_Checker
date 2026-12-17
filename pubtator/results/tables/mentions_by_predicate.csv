@@ -1,0 +1,8 @@
+predicate,both_mentioned,yes_if_both_mentioned,no_with_both_mentioned,no_with_entity_missing
+biolink:related_to,79.66,89.15,4.48,20.14
+biolink:negatively_correlated_with,86.25,36.37,48.18,13.73
+biolink:positively_correlated_with,85.96,48.71,36.03,14.01
+biolink:treats_or_applied_or_studied_to_treat,77.23,72.45,13.63,21.31
+biolink:causes,66.36,53.8,17.81,31.26
+biolink:physically_interacts_with,80.51,64.39,23.71,19.38
+biolink:pharmacologically_interacts_with,95.3,25.69,66.0,4.7

@@ -1,0 +1,18 @@
+# Direct dependencies. Exact versions used are in requirements.lock.txt.
+vllm
+openai
+httpx
+aiohttp
+easy-entrez
+python-dotenv
+pydantic
+polars
+pyarrow
+pandas
+duckdb
+lxml
+scikit-learn
+scipy
+matplotlib
+tqdm
+openpyxl
