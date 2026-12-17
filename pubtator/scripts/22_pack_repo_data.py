@@ -16,7 +16,7 @@ Output: sample/pairs.parquet            122,961 (edge, PMID) pairs and which sam
         sample/population.csv           number of pairs and edges per predicate in the whole KGX
         grades/astra_6.3_max.csv        the 140 blind grades
         verdicts/<model>.parquet        run, row of the pair, verdict, entity-mention flags
-        verdicts/labeled.csv            verdicts on the labeled triples, all models
+        verdicts/labeled.csv            verdicts on the labeled triples (labeled_<model>.csv for a compared model)
 """
 import argparse
 import csv
@@ -65,6 +65,8 @@ if args.model:
     base = f"{J}/models/{args.model}"
     runs = {os.path.relpath(d, base): d for d in sorted(glob.glob(f"{base}/control") + glob.glob(f"{base}/*/r*")) if glob.glob(f"{d}/shard*.db")}
     pack_runs(runs, f"{args.out}/verdicts/{args.model}.parquet")
+    pd.read_sql("SELECT subject_curie, predicate, object_curie, PMID, ground_truth, support FROM evaluations", sqlite3.connect(f"{base}/labeled.db")).assign(
+        run=args.model).to_csv(f"{args.out}/verdicts/labeled_{args.model}.csv", index=False)
     raise SystemExit
 
 con.execute(f"""COPY (

@@ -71,3 +71,19 @@ python -I scripts/12_kgx_audit.py; python -I scripts/13_synonym_coverage.py; pyt
 ```
 
 followed by the analysis scripts of section 1 and `python -I scripts/20_share_bundle.py` for the report figures.
+
+## 4. Compare another model with gpt-oss-120b
+
+Add `model_profiles/<model>-vllm.json` to the checker (see "Using Another Model" in the main README), download the weights to `models/<name>`, where
+`<name>` is the last part of `hf_repo`, and restore the sample and abstracts as in section 2. Then, for a model that fits on one GPU:
+
+```bash
+bash scripts/start_vllm.sh <model>-vllm 0 8120
+bash scripts/start_vllm.sh <model>-vllm 1 8121
+bash scripts/21_run_model.sh <model> "8120 8121"      # all 67,344 pairs once, the 7,000 comparison pairs nine times
+python -I scripts/23_compare_model.py --model <model>   # reports/<model>/
+python -I scripts/22_pack_repo_data.py --model <model>  # verdicts/<model>.parquet, kept in git
+```
+
+For a model that needs both GPUs, start one server with `0,1` and pass its port only.
+Where the verdicts are stored in `verdicts/<model>.parquet`, `scripts/00b_restore_repo_data.py` and `scripts/23_compare_model.py` reproduce the comparison without a GPU.

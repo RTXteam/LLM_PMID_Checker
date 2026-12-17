@@ -76,8 +76,10 @@ for path in sorted(glob.glob(f"{ROOT}/verdicts/*.parquet")):
             d.to_sql("evaluations", db, index=False)
 for path in sorted(glob.glob(f"{ROOT}/verdicts/labeled*.csv")):
     for run, d in pd.read_csv(path, dtype=str).groupby("run"):
-        out = f"{ROOT}/results/judge_check/{run}.db"
+        compared = os.path.basename(path) != "labeled.csv"
+        out = f"{ROOT}/results/judgments/models/{run}/labeled.db" if compared else f"{ROOT}/results/judge_check/{run}.db"
         if not os.path.exists(out):
+            os.makedirs(os.path.dirname(out), exist_ok=True)
             with sqlite3.connect(out) as db:
                 d.drop(columns="run").to_sql("evaluations", db, index=False)
 print("restored")
