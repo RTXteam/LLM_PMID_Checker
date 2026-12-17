@@ -343,6 +343,23 @@ python scripts/compare_coverage.py \
 
 This reports unique 4-key counts, duplicates, overlap between tables, coverage percentage, and lists any missing or extra keys.
 
+## Using Another Model
+
+Sampling, token limit, timeout and reasoning settings are read from `model_profiles/<served model name>.json`. A model without such a file uses the defaults in `src/config.py`, which are the settings used for gpt-oss. Adding a model needs no code change: serve it with vLLM under that name and add a file like
+
+```json
+{
+  "hf_repo": "org/model",
+  "temperature": 1.0,
+  "max_tokens": 16384,
+  "request_timeout": 1800,
+  "ask_for_think_tags": false,
+  "extra_body": {"top_k": 20}
+}
+```
+
+Set `ask_for_think_tags` to `false` for models that reason natively, and start vLLM with the matching `--reasoning-parser`. `hf_repo`, `hf_revision` and `server_args` only document how the model was served.
+
 ## Available Models
 
 | Model | HuggingFace Repo |

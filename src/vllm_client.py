@@ -4,7 +4,7 @@ import json
 import re
 from typing import Dict, Any, List, Union, TYPE_CHECKING
 from openai import AsyncOpenAI
-from .config import settings
+from .config import settings, load_model_profile
 from . import prompt_builder
 
 if TYPE_CHECKING:
@@ -16,13 +16,12 @@ logger = logging.getLogger(__name__)
 class VLLMClient:
     """Client for vLLM-served models via OpenAI-compatible API."""
 
-    DEFAULT_MAX_TOKENS = 4096
-
     def __init__(self, model: str = None, base_url: str = None):
         if model is None:
             model = settings.default_model or "gpt-oss-20b-vllm"
 
         self.model = model
+        self.profile = load_model_profile(model)
         self.base_url = (base_url or settings.vllm_base_url).rstrip('/')
 
         if not self.base_url.endswith('/v1'):
@@ -31,7 +30,7 @@ class VLLMClient:
         self.client = AsyncOpenAI(
             base_url=self.base_url,
             api_key="EMPTY",
-            timeout=settings.request_timeout,
+            timeout=self.profile["request_timeout"],
         )
 
         self.server_max_model_len = self._query_max_model_len()
@@ -133,7 +132,7 @@ class VLLMClient:
                 {"role": "user", "content": prompt},
             ]
 
-            max_tokens = self.DEFAULT_MAX_TOKENS
+            max_tokens = self.profile["max_tokens"]
             if self.server_max_model_len > 0:
                 est_input = self._estimate_token_count(system_msg + prompt)
                 available = self.server_max_model_len - est_input - 64
@@ -143,8 +142,9 @@ class VLLMClient:
                 model=self.model,
                 messages=messages,
                 max_tokens=max_tokens,
-                temperature=0.1,
-                top_p=0.95,
+                temperature=self.profile["temperature"],
+                top_p=self.profile["top_p"],
+                extra_body=self.profile["extra_body"] or None,
             )
 
             content = response.choices[0].message.content or ""
@@ -171,11 +171,13 @@ class VLLMClient:
         """Evaluate if an abstract supports a given triple."""
         prompt_text = prompt_builder.build_evaluation_prompt(triple, abstract)
 
-        preamble = (
-            "Analyze the abstract carefully and provide your final answer as a JSON object.\n"
-            "Use <think></think> tags to systematically reason through the evaluation "
-            "before providing your final JSON response.\n\n"
-        )
+        preamble = "Analyze the abstract carefully and provide your final answer as a JSON object.\n"
+        if self.profile["ask_for_think_tags"]:
+            preamble += (
+                "Use <think></think> tags to systematically reason through the evaluation "
+                "before providing your final JSON response.\n"
+            )
+        preamble += "\n"
 
         full_prompt = preamble + prompt_text
 

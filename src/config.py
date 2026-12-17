@@ -1,6 +1,8 @@
 """Configuration settings for the LLM PMID Checker system."""
+import json
 import os
-from typing import Optional, List, Dict
+from pathlib import Path
+from typing import Any, Optional, List, Dict
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 
@@ -11,6 +13,31 @@ DEFAULT_VLLM_MODELS = [
     "gpt-oss-20b-vllm",
     "gpt-oss-120b-vllm",
 ]
+
+# Per-model settings: model_profiles/<served model name>.json. A model without a
+# file uses the defaults below, which are the settings used for gpt-oss.
+MODEL_PROFILE_DIR = Path(__file__).resolve().parent.parent / "model_profiles"
+DEFAULT_MODEL_PROFILE: Dict[str, Any] = {
+    "temperature": 0.1,
+    "top_p": 0.95,
+    "max_tokens": 4096,          # includes the model's reasoning
+    "request_timeout": 180,      # seconds
+    "ask_for_think_tags": True,  # False for models that reason natively
+    "extra_body": {},            # passed to vLLM as is, e.g. top_k, chat_template_kwargs
+}
+
+
+def profiled_models() -> List[str]:
+    """Names of the models that have a profile file."""
+    return sorted(p.stem for p in MODEL_PROFILE_DIR.glob("*.json"))
+
+
+def load_model_profile(model: str) -> Dict[str, Any]:
+    """Return the settings for a model: its profile file on top of the defaults."""
+    path = MODEL_PROFILE_DIR / f"{model}.json"
+    profile = json.loads(path.read_text()) if path.exists() else {}
+    return {**DEFAULT_MODEL_PROFILE, **profile}
+
 
 class Settings(BaseModel):
     """Application settings."""
@@ -37,7 +64,6 @@ class Settings(BaseModel):
 
     # Request settings
     max_retries: int = 3
-    request_timeout: int = 180
 
     # Batch processing settings
     max_concurrent_requests: int = int(os.getenv("MAX_CONCURRENT_REQUESTS", "5"))
@@ -52,7 +78,7 @@ class Settings(BaseModel):
                 parsed_models = [model.strip() for model in vllm_models_env.split(",") if model.strip()]
                 self.available_vllm_models = parsed_models if parsed_models else list(DEFAULT_VLLM_MODELS)
             else:
-                self.available_vllm_models = list(DEFAULT_VLLM_MODELS)
+                self.available_vllm_models = list(DEFAULT_VLLM_MODELS) + profiled_models()
         
         # Parse per-model vLLM URLs: "model1=url1,model2=url2"
         vllm_urls_env = os.getenv("VLLM_MODEL_URLS", "")
