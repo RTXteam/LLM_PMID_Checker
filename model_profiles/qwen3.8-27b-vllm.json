@@ -1,0 +1,14 @@
+{
+  "hf_repo": "Qwen/Qwen3.8-27B-FP8",
+  "hf_revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 16384,
+  "request_timeout": 3600,
+  "ask_for_think_tags": false,
+  "extra_body": {
+    "top_k": 20,
+    "reasoning_effort": "xhigh"
+  },
+  "server_args": ["--reasoning-parser", "qwen3", "--language-model-only", "--no-enable-prefix-caching", "--max-num-seqs", "256", "--max-num-batched-tokens", "32768"]
+}
