@@ -1,0 +1,754 @@
+{
+  "rows_judged": 122961,
+  "rows_error": 0,
+  "pair_support": [
+    {
+      "predicate": "biolink:related_to",
+      "kg_pairs": 16795347,
+      "judged": 10000,
+      "yes": 71.02000000000001,
+      "yes_lo": 70.12287005967268,
+      "yes_hi": 71.90098605576203,
+      "maybe": 4.36,
+      "maybe_lo": 3.976980840265766,
+      "maybe_hi": 4.778071818704762,
+      "no": 24.62,
+      "no_lo": 23.785491123309168,
+      "no_hi": 25.47400135006226
+    },
+    {
+      "predicate": "biolink:negatively_correlated_with",
+      "kg_pairs": 4469520,
+      "judged": 10000,
+      "yes": 31.369999999999997,
+      "yes_lo": 30.467868435004902,
+      "yes_hi": 32.28643986991667,
+      "maybe": 6.72,
+      "maybe_lo": 6.245711491790244,
+      "maybe_hi": 7.227528628285225,
+      "no": 61.91,
+      "no_lo": 60.953806386494534,
+      "no_hi": 62.85704643628506
+    },
+    {
+      "predicate": "biolink:positively_correlated_with",
+      "kg_pairs": 4038067,
+      "judged": 10000,
+      "yes": 41.870000000000005,
+      "yes_lo": 40.90634443218569,
+      "yes_hi": 42.83989961070278,
+      "maybe": 8.09,
+      "maybe_lo": 7.57149858033104,
+      "maybe_hi": 8.64068934555535,
+      "no": 50.03999999999999,
+      "no_lo": 49.060173137102424,
+      "no_hi": 51.019796141899356
+    },
+    {
+      "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+      "kg_pairs": 6784562,
+      "judged": 10000,
+      "yes": 55.96,
+      "yes_lo": 54.98488257768872,
+      "yes_hi": 56.93053999357629,
+      "maybe": 9.1,
+      "maybe_lo": 8.551881702048727,
+      "maybe_hi": 9.679530518632575,
+      "no": 34.94,
+      "no_lo": 34.01145500521229,
+      "no_hi": 35.880111450618024
+    },
+    {
+      "predicate": "biolink:causes",
+      "kg_pairs": 3054511,
+      "judged": 10000,
+      "yes": 35.75,
+      "yes_lo": 34.81627964942017,
+      "yes_hi": 36.694664706196164,
+      "maybe": 15.18,
+      "maybe_lo": 14.490078476165404,
+      "maybe_hi": 15.896664152786252,
+      "no": 49.07,
+      "no_lo": 48.09071475319916,
+      "no_hi": 50.04999951000948
+    },
+    {
+      "predicate": "biolink:physically_interacts_with",
+      "kg_pairs": 249887,
+      "judged": 10000,
+      "yes": 51.839999999999996,
+      "yes_lo": 50.86014502122386,
+      "yes_hi": 52.81844181285796,
+      "maybe": 5.07,
+      "maybe_lo": 4.65699676507089,
+      "maybe_hi": 5.517510596181212,
+      "no": 43.09,
+      "no_lo": 42.12224002186968,
+      "no_hi": 44.06306703057305
+    },
+    {
+      "predicate": "biolink:pharmacologically_interacts_with",
+      "kg_pairs": 7344,
+      "judged": 7344,
+      "yes": 24.482570806100217,
+      "yes_lo": 23.51265207312983,
+      "yes_hi": 25.47917159383654,
+      "maybe": 4.820261437908497,
+      "maybe_lo": 4.353552567248618,
+      "maybe_hi": 5.334212068287347,
+      "no": 70.69716775599129,
+      "no_lo": 69.64557519340902,
+      "no_hi": 71.72711852388613
+    },
+    {
+      "predicate": "ALL (weighted)",
+      "kg_pairs": 35399238,
+      "judged": 67344,
+      "yes": 56.61379071154017,
+      "yes_lo": 56.1193065012352,
+      "yes_hi": 57.10827492184514,
+      "maybe": 6.9306623950492945,
+      "maybe_lo": 6.687932576662009,
+      "maybe_hi": 7.17339221343658,
+      "no": 36.455546893410535,
+      "no_lo": 35.97963458067413,
+      "no_hi": 36.93145920614694
+    }
+  ],
+  "edge_support": [
+    {
+      "predicate": "biolink:related_to",
+      "kg_edges": 4994917,
+      "edges_judged": 4000,
+      "abstracts_judged": 8969,
+      "edges_over_cap": 51,
+      "any_yes": 68.25,
+      "any_yes_lo": 66.7904643454494,
+      "any_yes_hi": 69.67451468868622,
+      "any_yes_or_maybe": 71.75
+    },
+    {
+      "predicate": "biolink:negatively_correlated_with",
+      "kg_edges": 1892926,
+      "edges_judged": 4000,
+      "abstracts_judged": 7962,
+      "edges_over_cap": 38,
+      "any_yes": 38.925,
+      "any_yes_lo": 37.425287265408244,
+      "any_yes_hi": 40.445965183739574,
+      "any_yes_or_maybe": 46.650000000000006
+    },
+    {
+      "predicate": "biolink:positively_correlated_with",
+      "kg_edges": 1769107,
+      "edges_judged": 4000,
+      "abstracts_judged": 7657,
+      "edges_over_cap": 26,
+      "any_yes": 48.25,
+      "any_yes_lo": 46.70385457911619,
+      "any_yes_hi": 49.799503595692705,
+      "any_yes_or_maybe": 55.474999999999994
+    },
+    {
+      "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+      "kg_edges": 1208006,
+      "edges_judged": 4000,
+      "abstracts_judged": 12721,
+      "edges_over_cap": 130,
+      "any_yes": 47.225,
+      "any_yes_lo": 45.681274892232686,
+      "any_yes_hi": 48.774050213535716,
+      "any_yes_or_maybe": 52.349999999999994
+    },
+    {
+      "predicate": "biolink:causes",
+      "kg_edges": 676806,
+      "edges_judged": 4000,
+      "abstracts_judged": 11151,
+      "edges_over_cap": 84,
+      "any_yes": 31.95,
+      "any_yes_lo": 30.52288245985441,
+      "any_yes_hi": 33.411754714603234,
+      "any_yes_or_maybe": 44.5
+    },
+    {
+      "predicate": "biolink:physically_interacts_with",
+      "kg_edges": 101925,
+      "edges_judged": 4000,
+      "abstracts_judged": 7537,
+      "edges_over_cap": 39,
+      "any_yes": 44.824999999999996,
+      "any_yes_lo": 43.28950254229942,
+      "any_yes_hi": 46.37042806034979,
+      "any_yes_or_maybe": 48.875
+    },
+    {
+      "predicate": "biolink:pharmacologically_interacts_with",
+      "kg_edges": 5725,
+      "edges_judged": 4000,
+      "abstracts_judged": 5175,
+      "edges_over_cap": 1,
+      "any_yes": 28.525,
+      "any_yes_lo": 27.1468079090888,
+      "any_yes_hi": 29.944401693209144,
+      "any_yes_or_maybe": 33.575
+    },
+    {
+      "predicate": "ALL (weighted)",
+      "kg_edges": 10649412,
+      "edges_judged": 28000,
+      "abstracts_judged": 61172,
+      "edges_over_cap": 369,
+      "any_yes": 54.777556859477315,
+      "any_yes_lo": 53.980734482510194,
+      "any_yes_hi": 55.574379236444436,
+      "any_yes_or_maybe": 60.412939777801824
+    }
+  ],
+  "edge_support_by_n_abstracts": [
+    {
+      "abstracts_per_edge": "1",
+      "edges_judged": 20381,
+      "share_of_kg_edges": 70.45513098281859,
+      "any_yes": 47.82481006440381,
+      "any_yes_lo": 46.842040661044074,
+      "any_yes_hi": 48.80757946776355
+    },
+    {
+      "abstracts_per_edge": "2",
+      "edges_judged": 3317,
+      "share_of_kg_edges": 12.689917635828158,
+      "any_yes": 62.1468417754658,
+      "any_yes_lo": 59.94885926292481,
+      "any_yes_hi": 64.34482428800679
+    },
+    {
+      "abstracts_per_edge": "3-5",
+      "edges_judged": 2412,
+      "share_of_kg_edges": 9.33006535478203,
+      "any_yes": 71.8214078532543,
+      "any_yes_lo": 69.53350457366663,
+      "any_yes_hi": 74.10931113284198
+    },
+    {
+      "abstracts_per_edge": "6-25",
+      "edges_judged": 1521,
+      "share_of_kg_edges": 6.138560610200827,
+      "any_yes": 85.5817313586068,
+      "any_yes_lo": 83.46366841361598,
+      "any_yes_hi": 87.69979430359763
+    },
+    {
+      "abstracts_per_edge": ">25",
+      "edges_judged": 369,
+      "share_of_kg_edges": 1.3863254163704062,
+      "any_yes": 89.5655879160545,
+      "any_yes_lo": 85.79065766414628,
+      "any_yes_hi": 93.34051816796271
+    }
+  ],
+  "entity_mentions": [
+    {
+      "mention": "both mentioned",
+      "all_pairs": 79.60660217968534,
+      "among_no": 45.66918031780999,
+      "yes_within": 71.10912688577284
+    },
+    {
+      "mention": "subject only",
+      "all_pairs": 12.830683913026602,
+      "among_no": 33.73206929963545,
+      "yes_within": 0.04856294627434031
+    },
+    {
+      "mention": "object only",
+      "all_pairs": 6.598679076368819,
+      "among_no": 17.967353072042417,
+      "yes_within": 0.0
+    },
+    {
+      "mention": "neither",
+      "all_pairs": 0.9640348309192417,
+      "among_no": 2.631397310512145,
+      "yes_within": 0.0
+    }
+  ],
+  "mentions_by_predicate": [
+    {
+      "predicate": "biolink:related_to",
+      "both_mentioned": 79.66,
+      "yes_if_both_mentioned": 89.15390409239266,
+      "no_with_both_mentioned": 4.4799999999999995,
+      "no_with_entity_missing": 20.14
+    },
+    {
+      "predicate": "biolink:negatively_correlated_with",
+      "both_mentioned": 86.25,
+      "yes_if_both_mentioned": 36.37101449275362,
+      "no_with_both_mentioned": 48.18,
+      "no_with_entity_missing": 13.73
+    },
+    {
+      "predicate": "biolink:positively_correlated_with",
+      "both_mentioned": 85.96000000000001,
+      "yes_if_both_mentioned": 48.70870172173104,
+      "no_with_both_mentioned": 36.03,
+      "no_with_entity_missing": 14.01
+    },
+    {
+      "predicate": "biolink:treats_or_applied_or_studied_to_treat",
+      "both_mentioned": 77.23,
+      "yes_if_both_mentioned": 72.44594069662048,
+      "no_with_both_mentioned": 13.63,
+      "no_with_entity_missing": 21.310000000000002
+    },
+    {
+      "predicate": "biolink:causes",
+      "both_mentioned": 66.36,
+      "yes_if_both_mentioned": 53.79746835443038,
+      "no_with_both_mentioned": 17.810000000000002,
+      "no_with_entity_missing": 31.259999999999998
+    },
+    {
+      "predicate": "biolink:physically_interacts_with",
+      "both_mentioned": 80.51,
+      "yes_if_both_mentioned": 64.38951683020743,
+      "no_with_both_mentioned": 23.71,
+      "no_with_entity_missing": 19.38
+    },
+    {
+      "predicate": "biolink:pharmacologically_interacts_with",
+      "both_mentioned": 95.30228758169935,
+      "yes_if_both_mentioned": 25.68938419774253,
+      "no_with_both_mentioned": 65.99945533769062,
+      "no_with_entity_missing": 4.697712418300654
+    }
+  ],
+  "pair_support_by_entity_types": [
+    {
+      "entity_types": "chemical - chemical",
+      "judged": 14916,
+      "share_of_kg_pairs": 14.84461467080167,
+      "yes": 59.36735684774668,
+      "yes_lo": 58.095386514832995,
+      "yes_hi": 60.63932718066036
+    },
+    {
+      "entity_types": "chemical - disease",
+      "judged": 20196,
+      "share_of_kg_pairs": 31.64329331241536,
+      "yes": 51.385094638408034,
+      "yes_lo": 50.59600632955097,
+      "yes_hi": 52.1741829472651
+    },
+    {
+      "entity_types": "chemical - gene",
+      "judged": 10541,
+      "share_of_kg_pairs": 14.8772612639289,
+      "yes": 53.324933720280065,
+      "yes_lo": 52.07747301679745,
+      "yes_hi": 54.57239442376268
+    },
+    {
+      "entity_types": "disease - gene",
+      "judged": 8742,
+      "share_of_kg_pairs": 27.75046424050145,
+      "yes": 63.79649518654066,
+      "yes_lo": 62.665025278694046,
+      "yes_hi": 64.92796509438728
+    },
+    {
+      "entity_types": "gene - gene",
+      "judged": 12945,
+      "share_of_kg_pairs": 10.876700175580051,
+      "yes": 54.28011938213309,
+      "yes_lo": 52.7042980435657,
+      "yes_hi": 55.85594072070047
+    }
+  ],
+  "comparisons": [
+    {
+      "run": "120b as shipped: abstract only, Node Normalizer synonyms",
+      "rows": 7000,
+      "agreement_pct": 82.27142857142857,
+      "kappa": 0.6836239886948111,
+      "weighted_yes_main": {
+        "pct": 56.755526181100294,
+        "lo": 55.20545188304576,
+        "hi": 58.30560047915482,
+        "n": 7000
+      },
+      "weighted_yes_other": {
+        "pct": 47.91082062557393,
+        "lo": 46.25345739847241,
+        "hi": 49.568183852675446,
+        "n": 7000
+      }
+    },
+    {
+      "run": "120b: + title",
+      "rows": 7000,
+      "agreement_pct": 83.31428571428572,
+      "kappa": 0.701113833516311,
+      "weighted_yes_main": {
+        "pct": 56.755526181100294,
+        "lo": 55.20545188304576,
+        "hi": 58.30560047915482,
+        "n": 7000
+      },
+      "weighted_yes_other": {
+        "pct": 49.02053063684591,
+        "lo": 47.36976063306787,
+        "hi": 50.671300640623954,
+        "n": 7000
+      }
+    },
+    {
+      "run": "20b: + title + MeSH/Gene synonyms (same input as main run)",
+      "rows": 6999,
+      "agreement_pct": 78.91127303900556,
+      "kappa": 0.6260398587262557,
+      "weighted_yes_main": {
+        "pct": 56.74227563484443,
+        "lo": 55.19129400435811,
+        "hi": 58.293257265330745,
+        "n": 6999
+      },
+      "weighted_yes_other": {
+        "pct": 48.322392541254615,
+        "lo": 46.67566404244334,
+        "hi": 49.96912104006589,
+        "n": 6999
+      }
+    }
+  ],
+  "judge_check": [
+    {
+      "run": "120b_abstract",
+      "n": 219,
+      "accuracy": 87.67123287671232,
+      "precision": 85.86956521739131,
+      "recall": 84.94623655913979,
+      "specificity": 89.68253968253968
+    },
+    {
+      "run": "120b_title_abstract",
+      "n": 219,
+      "accuracy": 86.7579908675799,
+      "precision": 84.78260869565217,
+      "recall": 83.87096774193549,
+      "specificity": 88.88888888888889
+    },
+    {
+      "run": "120b_title_abstract_babel",
+      "n": 219,
+      "accuracy": 87.21461187214612,
+      "precision": 84.94623655913979,
+      "recall": 84.94623655913979,
+      "specificity": 88.88888888888889
+    },
+    {
+      "run": "20b_abstract",
+      "n": 219,
+      "accuracy": 86.3013698630137,
+      "precision": 87.05882352941177,
+      "recall": 79.56989247311827,
+      "specificity": 91.26984126984127
+    },
+    {
+      "run": "20b_title_abstract",
+      "n": 219,
+      "accuracy": 84.47488584474885,
+      "precision": 83.9080459770115,
+      "recall": 78.49462365591397,
+      "specificity": 88.88888888888889
+    }
+  ],
+  "synonym_ladder": [
+    {
+      "model": "120b",
+      "text": "abstract",
+      "synonyms": "Node Normalizer (as shipped)",
+      "rows": 7000,
+      "both_mentioned": 67.74645298862082,
+      "yes": 47.910820625573905,
+      "yes_lo": 46.25345739847239,
+      "yes_hi": 49.568183852675425,
+      "maybe": 6.8751028313095315,
+      "no": 45.21407654311654
+    },
+    {
+      "model": "120b",
+      "text": "title + abstract",
+      "synonyms": "Node Normalizer",
+      "rows": 7000,
+      "both_mentioned": 68.75000238705702,
+      "yes": 49.020530636845905,
+      "yes_lo": 47.36976063306786,
+      "yes_hi": 50.67130064062394,
+      "maybe": 5.892687421689699,
+      "no": 45.08678194146439,
+      "wrong_triples": 2087,
+      "wrong_triples_yes": 0.23957834211787254,
+      "wrong_triples_yes_or_maybe": 0.4791566842357451
+    },
+    {
+      "model": "120b",
+      "text": "title + abstract",
+      "synonyms": "+ MeSH / NCBI Gene (main run)",
+      "rows": 7000,
+      "both_mentioned": 79.83288179819012,
+      "yes": 56.755526181100294,
+      "yes_lo": 55.20545188304576,
+      "yes_hi": 58.30560047915482,
+      "maybe": 6.233561100947993,
+      "no": 37.010912717951726,
+      "wrong_triples": 2087,
+      "wrong_triples_yes": 0.287494010541447,
+      "wrong_triples_yes_or_maybe": 0.4791566842357451
+    },
+    {
+      "model": "120b",
+      "text": "title + abstract",
+      "synonyms": "+ MeSH / NCBI Gene (repeat of main run)",
+      "rows": 7000,
+      "both_mentioned": 79.37406669036208,
+      "yes": 56.68738654204928,
+      "yes_lo": 55.13000979783942,
+      "yes_hi": 58.244763286259136,
+      "maybe": 6.281022012394728,
+      "no": 37.03159144555597
+    },
+    {
+      "model": "120b",
+      "text": "title + abstract",
+      "synonyms": "Node Normalizer + Babel only",
+      "rows": 7000,
+      "both_mentioned": 77.67250882914486,
+      "yes": 56.59404773628178,
+      "yes_lo": 55.021257250088325,
+      "yes_hi": 58.166838222475235,
+      "maybe": 5.870251305974439,
+      "no": 37.535700957743785
+    },
+    {
+      "model": "120b",
+      "text": "title + abstract",
+      "synonyms": "+ MeSH / NCBI Gene + Babel",
+      "rows": 7000,
+      "both_mentioned": 78.97631287995522,
+      "yes": 57.47007144052084,
+      "yes_lo": 55.915158511948235,
+      "yes_hi": 59.024984369093445,
+      "maybe": 6.234898203176012,
+      "no": 36.29503035630315,
+      "wrong_triples": 2087,
+      "wrong_triples_yes": 0.1437470052707235,
+      "wrong_triples_yes_or_maybe": 0.3833253473885961
+    },
+    {
+      "model": "120b",
+      "text": "title + abstract",
+      "synonyms": "+ MeSH / NCBI Gene + PubTator's tagged words",
+      "rows": 7000,
+      "both_mentioned": 87.91679988987333,
+      "yes": 63.126923819659616,
+      "yes_lo": 61.67574243240569,
+      "yes_hi": 64.57810520691355,
+      "maybe": 6.571182543533848,
+      "no": 30.301893636806533
+    },
+    {
+      "model": "120b",
+      "text": "title + abstract",
+      "synonyms": "+ MeSH / NCBI Gene; PubTator's relation definitions",
+      "rows": 7000,
+      "both_mentioned": 79.48969912855188,
+      "yes": 61.597875332796704,
+      "yes_lo": 60.033732801249286,
+      "yes_hi": 63.16201786434412,
+      "maybe": 6.764336732333052,
+      "no": 31.637787934870236
+    },
+    {
+      "model": "20b",
+      "text": "title + abstract",
+      "synonyms": "+ MeSH / NCBI Gene",
+      "rows": 6999,
+      "both_mentioned": 71.22247951509027,
+      "yes": 48.32239254125463,
+      "yes_lo": 46.67566404244335,
+      "yes_hi": 49.96912104006591,
+      "maybe": 7.594222966500472,
+      "no": 44.0833844922449
+    }
+  ],
+  "synonym_changes": [
+    {
+      "change": "add the title",
+      "pairs": 7000,
+      "verdicts_changed": 13.600000000000001,
+      "became_yes": 353,
+      "stopped_being_yes": 314,
+      "yes_change_points": 1.109710011271994,
+      "lo": 0.020894101022653558,
+      "hi": 2.1985259215213344
+    },
+    {
+      "change": "add MeSH / NCBI Gene synonyms",
+      "pairs": 7000,
+      "verdicts_changed": 16.685714285714287,
+      "became_yes": 598,
+      "stopped_being_yes": 265,
+      "yes_change_points": 7.734995544254369,
+      "lo": 6.394446984465153,
+      "hi": 9.075544104043585
+    },
+    {
+      "change": "add Babel synonyms instead",
+      "pairs": 7000,
+      "verdicts_changed": 16.585714285714285,
+      "became_yes": 627,
+      "stopped_being_yes": 258,
+      "yes_change_points": 7.573517099435868,
+      "lo": 6.217926283795134,
+      "hi": 8.929107915076601
+    },
+    {
+      "change": "add Babel on top of MeSH / NCBI Gene",
+      "pairs": 7000,
+      "verdicts_changed": 14.314285714285715,
+      "became_yes": 386,
+      "stopped_being_yes": 320,
+      "yes_change_points": 0.714545259420556,
+      "lo": -0.40364060375417293,
+      "hi": 1.832731122595285
+    },
+    {
+      "change": "add the exact words PubTator tagged",
+      "pairs": 7000,
+      "verdicts_changed": 16.414285714285715,
+      "became_yes": 607,
+      "stopped_being_yes": 263,
+      "yes_change_points": 6.37139763855934,
+      "lo": 5.127643166918327,
+      "hi": 7.615152110200352
+    },
+    {
+      "change": "use PubTator's relation definitions",
+      "pairs": 7000,
+      "verdicts_changed": 18.2,
+      "became_yes": 682,
+      "stopped_being_yes": 326,
+      "yes_change_points": 4.842349151696429,
+      "lo": 3.793087598794995,
+      "hi": 5.891610704597864
+    },
+    {
+      "change": "nothing (repeat run)",
+      "pairs": 7000,
+      "verdicts_changed": 12.642857142857142,
+      "became_yes": 307,
+      "stopped_being_yes": 297,
+      "yes_change_points": -0.06813963905098747,
+      "lo": -1.0663793499017487,
+      "hi": 0.9301000717997736
+    },
+    {
+      "change": "use the 20b model",
+      "pairs": 6999,
+      "verdicts_changed": 21.08872696099443,
+      "became_yes": 285,
+      "stopped_being_yes": 785,
+      "yes_change_points": -8.419883093589815,
+      "lo": -9.815286118685487,
+      "hi": -7.024480068494143
+    }
+  ],
+  "run_times": [
+    {
+      "run": "babel_120b",
+      "gpus": 2,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 7.726137881566977,
+      "days_for_whole_kg_on_2_gpus": 26.514761259650324
+    },
+    {
+      "run": "babel_only_120b",
+      "gpus": 2,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 7.949002758870357,
+      "days_for_whole_kg_on_2_gpus": 25.771371278024482
+    },
+    {
+      "run": "control_babel",
+      "gpus": 2,
+      "rows": 2087,
+      "rows_per_s_per_gpu": 10.784998621196802,
+      "days_for_whole_kg_on_2_gpus": 18.994596901131185
+    },
+    {
+      "run": "control_basic",
+      "gpus": 2,
+      "rows": 2087,
+      "rows_per_s_per_gpu": 14.905301290882187,
+      "days_for_whole_kg_on_2_gpus": 13.743881951195648
+    },
+    {
+      "run": "control_enriched",
+      "gpus": 2,
+      "rows": 2087,
+      "rows_per_s_per_gpu": 14.03815394958712,
+      "days_for_whole_kg_on_2_gpus": 14.59285188954022
+    },
+    {
+      "run": "main_120b",
+      "gpus": 2,
+      "rows": 122961,
+      "rows_per_s_per_gpu": 9.794574464629072,
+      "days_for_whole_kg_on_2_gpus": 20.915324308236496
+    },
+    {
+      "run": "mentions_120b",
+      "gpus": 2,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 9.539236623052055,
+      "days_for_whole_kg_on_2_gpus": 21.475167194599425
+    },
+    {
+      "run": "pubtator_defs_120b",
+      "gpus": 2,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 9.827501292943055,
+      "days_for_whole_kg_on_2_gpus": 20.845247971220587
+    },
+    {
+      "run": "repeat_120b",
+      "gpus": 2,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 9.70319501157752,
+      "days_for_whole_kg_on_2_gpus": 21.112293542947544
+    },
+    {
+      "run": "title_120b",
+      "gpus": 1,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 8.05616296466797,
+      "days_for_whole_kg_on_2_gpus": 25.42856969097222
+    },
+    {
+      "run": "title_syn_20b",
+      "gpus": 1,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 16.09565417337319,
+      "days_for_whole_kg_on_2_gpus": 12.72745420486111
+    },
+    {
+      "run": "upstream_120b",
+      "gpus": 1,
+      "rows": 7000,
+      "rows_per_s_per_gpu": 9.72492358988608,
+      "days_for_whole_kg_on_2_gpus": 21.06512195138889
+    }
+  ]
+}

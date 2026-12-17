@@ -1,0 +1,8 @@
+predicate,rows,human_yes,llm_yes
+biolink:causes,20,30.0,40.0
+biolink:negatively_correlated_with,20,50.0,30.0
+biolink:pharmacologically_interacts_with,20,5.0,25.0
+biolink:physically_interacts_with,20,45.0,55.0
+biolink:positively_correlated_with,20,40.0,25.0
+biolink:related_to,20,50.0,65.0
+biolink:treats_or_applied_or_studied_to_treat,20,65.0,70.0

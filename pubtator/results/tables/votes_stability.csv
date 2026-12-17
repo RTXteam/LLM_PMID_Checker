@@ -1,0 +1,9 @@
+predicate,always_same_verdict,same_verdict_90_percent_or_more,always_yes,never_yes,sometimes_yes,close_call_yes_20_to_80_percent
+ALL (weighted),61.6,75.0,38.5,27.7,33.8,15.2
+related_to,67.7,81.0,52.9,16.6,30.5,12.2
+negatively_correlated_with,48.7,64.9,13.3,42.5,44.2,21.3
+positively_correlated_with,46.2,62.2,19.4,34.2,46.4,24.5
+treats_or_applied_or_studied_to_treat,65.2,76.6,39.1,31.2,29.7,13.5
+causes,57.9,69.5,20.6,49.5,29.9,14.7
+physically_interacts_with,74.0,82.4,39.4,38.9,21.7,9.7
+pharmacologically_interacts_with,78.0,84.9,15.4,68.6,16.0,6.6

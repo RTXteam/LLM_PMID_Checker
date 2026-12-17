@@ -1,0 +1,8 @@
+predicate	description
+biolink:related_to	The associated relation with no specific description. This type applies to various entity pairs.
+biolink:causes	A positive correlation. This type includes chemical-induced diseases.
+biolink:pharmacologically_interacts_with	A pharmacodynamic interaction between two chemicals that results in an array of side effects.
+biolink:physically_interacts_with	Physical interaction, like protein-binding. This type includes gene-gene, gene-chemical.
+biolink:negatively_correlated_with	A negative correlation exists when the status of the two entities tends to be opposite. This type includes disease-gene, chemical-gene, chemical co-expression, and gene co-expression.
+biolink:positively_correlated_with	A positive correlation exists when the status of one entity tends to increase (or decrease) as the other increases (or decreases). This type includes disease-gene, chemical-gene, chemical co-expression, and gene co-expression.
+biolink:treats_or_applied_or_studied_to_treat	A chemical/drug treats a disease.

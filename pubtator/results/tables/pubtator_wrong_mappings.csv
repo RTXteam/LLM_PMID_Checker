@@ -1,0 +1,15 @@
+tagged_word,usually_means,mapped_to,concept,pairs_with_this_word,all_pairs_of_concept,share
+pkc,protein kinase C,PRRT2,NCBIGene:112476,31771,33123,95.9
+tyrosine kinase,any tyrosine kinase,TXK,NCBIGene:7294,28244,28355,99.6
+p53,Trp53 (not its pseudogene),Trp53-ps,NCBIGene:22060,22831,22842,100.0
+cox 2,PTGS2 (cyclooxygenase-2),MT-CO2,NCBIGene:4513,21710,24515,88.6
+tcr,T-cell receptor,TRBV20OR9-2,NCBIGene:6962,21167,21244,99.6
+er,estrogen receptor,EREG,NCBIGene:2069,18568,20555,90.3
+iga,immunoglobulin A,CD79A,NCBIGene:973,17870,18939,94.4
+gh,growth hormone,GGH,NCBIGene:8836,16643,16997,97.9
+met,MET receptor,SLTM,NCBIGene:79811,13647,13736,99.4
+paf,platelet-activating factor (a lipid),PCLAF,NCBIGene:9768,9120,9363,97.4
+ace,ACE,AP2B1,NCBIGene:163,8155,8318,98.0
+gp120,HIV envelope protein gp120,ITIH4,NCBIGene:3700,8136,8667,93.9
+oedema,edema,Tang Hsi Ryu syndrome,MESH:C536897,6637,7525,88.2
+gan,gallium nitride,poly(dG-dA)n.poly(dC-dT)n,MESH:C050366,1704,1717,99.2

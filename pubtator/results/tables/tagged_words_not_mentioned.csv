@@ -1,0 +1,401 @@
+kg_name,curie,original,tagged,slots,in_babel_list
+Inflammation,NCIT:C3137,MESH:D007249,inflammatory,320,True
+Adverse drug response,HP:0020172,MESH:D064420,toxicity,141,True
+Adverse drug response,HP:0020172,MESH:D064420,cytotoxicity,88,False
+Adverse drug response,HP:0020172,MESH:D064420,cytotoxic,75,False
+blood platelet disease,MONDO:0002245,MESH:D001791,platelet aggregation,68,False
+precancerous condition,MONDO:0021074,MESH:D011230,carcinogenic,67,False
+PRRT2,NCBIGene:112476,NCBIGene:112476,pkc,59,True
+TRBV20OR9-2,NCBIGene:6962,NCBIGene:6962,tcr,58,False
+neoplasm,MONDO:0005070,MESH:D009369,tumor,50,True
+ITIH4,NCBIGene:3700,NCBIGene:3700,gp120,49,True
+brain hypoxia,EFO:1001766,MESH:D002534,hypoxic,49,False
+TXK,NCBIGene:7294,NCBIGene:7294,tyrosine kinase,43,False
+Trp53-ps,NCBIGene:22060,NCBIGene:22060,p53,43,False
+APP,NCBIGene:351,NCBIGene:351,abeta,41,True
+FGB,NCBIGene:2244,NCBIGene:2244,fibrinogen,38,False
+liver failure,MONDO:0100192,MESH:D017093,liver injury,36,False
+MAP2K7,NCBIGene:5609,NCBIGene:5609,mek,35,True
+drug-induced liver injury,MONDO:0005359,MESH:D056486,liver damage,33,True
+Graphite,CHEBI:27594,MESH:D002244,carbon,33,True
+Graphite,CHEBI:27594,MESH:D002244,c,32,True
+CD79A,NCBIGene:973,NCBIGene:973,iga,31,True
+Depressed mood,MONDO:0002050,MESH:D003866,depression,30,True
+Phosphorus,CHEBI:28659,MESH:D010758,p,29,True
+diabetes mellitus,MONDO:0005015,MESH:D003920,diabetic,29,False
+Tenamfetamine,CHEBI:166520,MESH:D015104,mda,27,True
+GGH,NCBIGene:8836,NCBIGene:8836,gh,27,True
+neurotoxicity,MONDO:0005527,MESH:D020258,neurotoxic,25,True
+brain ischemia,MONDO:0005299,MESH:D002545,ischemic,25,True
+IL12B,NCBIGene:3593,NCBIGene:3593,il 12,25,True
+hereditary sensory and autonomic neuropathy type 5,MONDO:0012092,MESH:D000699,analgesia,24,False
+poly(dG-dA)n.poly(dC-dT)n,MESH:C050366,MESH:C050366,gan,24,False
+caesium atom,CHEBI:30514,MESH:D002586,cs,24,True
+visual epilepsy,MONDO:0001386,MESH:D012640,seizure,23,True
+hemolytic anemia,MONDO:0003664,MESH:D000743,anaemia,23,False
+drug allergy,MONDO:0000775,MESH:D004342,allergy,23,True
+Lysophosphotidylserine,CHEBI:16412,MESH:D008070,lps,23,True
+status asthmaticus,MONDO:0004766,MESH:D013224,asthmatic,23,False
+HLA-A,NCBIGene:3105,NCBIGene:3105,hla,23,True
+Cadmium,CHEBI:22977,MESH:D002104,cds,22,True
+DNAH8,NCBIGene:1769,NCBIGene:1769,atpase,22,True
+PCLAF,NCBIGene:9768,NCBIGene:9768,paf,21,True
+bone disorder,MONDO:0005381,MESH:D001847,bone loss,21,True
+Tang Hsi Ryu syndrome,UMLS:C2931363,MESH:C536897,oedema,21,False
+6-methyladenine,CHEBI:28871,MESH:C005955,m6a,21,True
+MT-CO2,NCBIGene:4513,NCBIGene:4513,cox 2,21,False
+NFKB1,NCBIGene:4790,NCBIGene:4790,nf kappab,21,True
+AGT,NCBIGene:183,NCBIGene:183,angiotensin ii,21,True
+AP2B1,NCBIGene:163,NCBIGene:163,ace,20,False
+SLTM,NCBIGene:79811,NCBIGene:79811,met,20,True
+IL1A,NCBIGene:3552,NCBIGene:3552,il 1,20,False
+EREG,NCBIGene:2069,NCBIGene:2069,er,20,True
+HNF4A,NCBIGene:3172,NCBIGene:3172,tcf,19,True
+D-glucose,CHEBI:17234,MESH:D005947,glucose,19,True
+Fever,HP:0001945,MESH:D005334,hyperthermia,19,True
+Graphite,CHEBI:27594,MESH:D006108,graphene,19,True
+inborn mitochondrial metabolism disorder,MONDO:0004069,MESH:D028361,mitochondrial dysfunction,19,True
+cerebral infarction,MONDO:0002679,MESH:D002544,ischemic stroke,18,False
+Adverse drug response,HP:0020172,MESH:D064420,toxic,18,False
+multidrug-resistant tuberculosis,MONDO:0005861,MESH:D018088,mdr,18,False
+HDAC9,NCBIGene:9734,NCBIGene:9734,hdac,18,True
+Asparagine,CHEBI:17196,MESH:C005855,tmao,18,True
+NR1I3,NCBIGene:9970,NCBIGene:9970,car,17,True
+HLA-C,NCBIGene:3107,NCBIGene:3107,mhc,17,True
+RBMS3,NCBIGene:27303,NCBIGene:27303,rna binding protein,17,True
+punky blue,PUBCHEM.COMPOUND:134699,MESH:C038619,no3,17,False
+gallium atom,CHEBI:49631,MESH:D005708,ga,17,True
+cervical polyp,MONDO:0000751,MESH:D002583,cervical cancer,16,True
+Propiverine,CHEBI:8493,MESH:C015586,p4,16,False
+drug allergy,MONDO:0000775,MESH:D004342,hypersensitivity,16,True
+aneurysm,MONDO:0005385,MESH:D014652,endothelial dysfunction,16,False
+Calcinosis cutis,HP:0025520,MESH:D000092182,metastatic,16,False
+Nfkb1,NCBIGene:18033,NCBIGene:18033,nf kappab,16,True
+DNA Virus Infections,UMLS:C0012922,MESH:D004266,dna damage,15,False
+sulfated polyvinyl alcohol,MESH:C063253,MESH:C063253,pva,15,False
+Phosphorus,CHEBI:28659,MESH:D010758,ps,15,True
+post operative nausea and vomiting,EFO:0004888,MESH:D020250,nausea and vomiting,15,False
+Hyperglycemic Hyperosmolar Nonketotic Coma,UMLS:C0020457,MESH:D006944,hyperglycemic,15,False
+Ergocalciferol,CHEBI:27300,MESH:D002762,vitamin d3,15,True
+Smoke Inhalation Injury,UMLS:C0037367,MESH:D015208,smoking,15,False
+NR4A1,NCBIGene:3164,NCBIGene:3164,hormone receptor,15,True
+lithium orotate,UNII:L2N7Z24B30,MESH:D008094,lithium,15,True
+C1QA,NCBIGene:712,NCBIGene:712,c1q,15,False
+SLC17A5,NCBIGene:26503,NCBIGene:26503,ast,14,True
+Cyp2g1,NCBIGene:25251,NCBIGene:25251,cytochrome p 450,14,True
+bacterial infectious disease,MONDO:0005113,MESH:D001424,bacterial,14,True
+p53-ps,NCBIGene:301300,NCBIGene:301300,p53,14,False
+hypertensive retinopathy,MONDO:0006797,MESH:D058437,retinopathy,14,False
+neoplasm,MONDO:0005070,MESH:D009369,cancer,14,True
+BMP1,NCBIGene:649,NCBIGene:649,bmp,13,False
+secondary Parkinson disease,MONDO:0006966,MESH:D010302,parkinsonism,13,False
+Tioguanine,CHEBI:9555,MESH:D013866,tg,13,True
+drug-induced liver injury,MONDO:0005359,MESH:D056486,hepatitis,13,False
+"Malformations of Cortical Development, Group I",UMLS:C3850040,MESH:D065703,neuronal apoptosis,13,False
+myotonic dystrophy,MONDO:0016107,MESH:D009223,dm,13,False
+hereditary angioedema type 3,MONDO:0012526,MESH:D056828,estrogenic,13,False
+PIK3R1,NCBIGene:5295,NCBIGene:5295,phosphatidylinositol 3 kinase,13,False
+nervous system disorder,MONDO:0005071,MESH:D009422,neuropathy,13,False
+Water,CHEBI:15377,MESH:D014867,water,13,True
+TAT,NCBIGene:6898,NCBIGene:6898,tat,13,True
+lung disorder,MONDO:0005275,MESH:D008171,lung,12,True
+liver failure,MONDO:0100192,MESH:D017093,liver,12,False
+Edema,HP:0000969,MESH:D004487,swelling,12,True
+TGFB1,NCBIGene:7040,NCBIGene:7040,tgf beta,12,True
+AA amyloidosis,MONDO:0019439,MESH:C000718787,amyloid,12,False
+blood platelet disease,MONDO:0002245,MESH:D001791,platelet,12,False
+SI,NCBIGene:6476,NCBIGene:6476,alpha glucosidase,12,True
+Sulfanilamide,CHEBI:45373,MESH:D000077145,sa,12,True
+HSPA4,NCBIGene:3308,NCBIGene:3308,hsp70,12,True
+PLG,NCBIGene:5340,NCBIGene:5340,plasmin,12,True
+hereditary endocrine growth disease,MONDO:0015514,MESH:D006130,growth retardation,12,False
+IL9,NCBIGene:3578,NCBIGene:3578,p40,12,True
+lithium orotate,UNII:L2N7Z24B30,MESH:D008094,li,11,True
+CALM1,NCBIGene:801,NCBIGene:801,calmodulin,11,False
+blood coagulation disease,MONDO:0001531,MESH:D001778,coagulation,11,False
+cardiomyopathy,MONDO:0004994,MESH:D009202,myocardial injury,11,False
+AGT,NCBIGene:183,NCBIGene:183,ang ii,11,True
+Calcinosis cutis,HP:0025520,MESH:D000092182,metastatic disease,11,False
+"Brain Damage, Chronic",UMLS:C0006109,MESH:D001925,brain damage,11,False
+Neuromuscular Manifestations,UMLS:C0752252,MESH:D020879,neuromuscular blockade,11,False
+Soft Tissue Injuries,UMLS:C0037578,MESH:D017695,tissue injury,11,False
+mt-Co2,NCBIGene:17709,NCBIGene:17709,cox 2,11,False
+drug allergy,MONDO:0000775,MESH:D004342,allergic,11,False
+psychiatric disorder,MONDO:0002025,MESH:D001523,psychiatric,11,True
+ZHX2,NCBIGene:22882,NCBIGene:22882,raf,11,True
+IL2RB,NCBIGene:3560,NCBIGene:3560,il 2 receptor,11,False
+sulfur,CHEBI:26833,MESH:D013455,s,10,True
+Soft Tissue Injuries,UMLS:C0037578,MESH:D017695,tissue damage,10,False
+Agt,NCBIGene:24179,NCBIGene:24179,ang ii,10,True
+Labor Pain,NCIT:C92821,MESH:D048949,labor,10,False
+diabetes mellitus,MONDO:0005015,MESH:D003920,diabetes,10,True
+Pclaf,NCBIGene:300795,NCBIGene:300795,paf,10,True
+visual epilepsy,MONDO:0001386,MESH:D012640,seizures,10,True
+Gnrhr,NCBIGene:81668,NCBIGene:81668,growth hormone,10,True
+H3P16,NCBIGene:644914,NCBIGene:644914,p21,10,True
+Gnrhr,NCBIGene:81668,NCBIGene:81668,gh,10,True
+tumor of adipose tissue,MONDO:0021354,MESH:D018205,adiposity,10,False
+CYP4F3,NCBIGene:4051,NCBIGene:4051,cytochrome p 450,10,True
+ring chromosome 20,MONDO:0015436,MESH:C580424,r,10,False
+cognitive disorder,MONDO:0002039,MESH:D003072,cognitive decline,9,True
+CXCR6,NCBIGene:10663,NCBIGene:10663,g protein coupled receptor,9,True
+skin disorder,MONDO:0005093,MESH:D012871,skin lesions,9,False
+habitual spontaneous abortion,MONDO:0006774,MESH:D000026,abortion,9,False
+JUNB,NCBIGene:3726,NCBIGene:3726,ap 1,9,True
+Tooth Loss,UMLS:C0080233,MESH:D016388,loss,9,False
+Death,MESH:D003643,MESH:D003643,died,9,True
+Ephb1,NCBIGene:24338,NCBIGene:24338,erk,9,True
+Neoplastic Cell Transformation,UMLS:C0007621,MESH:D002471,tumorigenic,9,False
+congestive splenomegaly,MONDO:0037251,MESH:D000094724,cirrhotic,9,False
+inborn mitochondrial metabolism disorder,MONDO:0004069,MESH:D028361,oxidative,9,False
+Dopamine,CHEBI:18243,MESH:D004298,dopamine,9,True
+myomatous neoplasm,MONDO:0021545,MESH:D019042,muscle,9,False
+communication disorder,MONDO:0002182,MESH:D003147,cap,9,False
+acute disease,MONDO:0020683,MESH:D000208,acute,9,False
+psoriatic arthritis,MONDO:0011849,MESH:D015535,psoriatic,9,True
+Agt,NCBIGene:11606,NCBIGene:11606,ang ii,9,False
+stomach disease,MONDO:0004298,MESH:D013272,gastric lesions,9,False
+inborn mitochondrial metabolism disorder,MONDO:0004069,MESH:D028361,mitochondrial,9,True
+lead atom,CHEBI:25016,MESH:D007854,pbs,9,True
+PTK2B,NCBIGene:2185,NCBIGene:2185,protein kinase b,9,True
+alcoholic fatty liver disease,MONDO:0021104,MESH:D005235,nash,9,True
+nobelium,CHEBI:33396,MESH:D009614,no,8,True
+mt-Co2,NCBIGene:26198,NCBIGene:26198,cox 2,8,False
+Osteoporotic Fractures,UMLS:C0521170,MESH:D058866,osteoporotic,8,False
+cuprous iodide,UNII:7DE9CA6IL2,MESH:C073870,cu i,8,False
+amsonic acid,PUBCHEM.COMPOUND:6668,MESH:C025953,da,8,False
+MYH14,NCBIGene:79784,NCBIGene:79784,myosin,8,True
+Inflammation,NCIT:C3137,MESH:D007249,inflammation,8,True
+heparin cofactor 2 deficiency,MONDO:0012876,MESH:C562865,hit,8,False
+KIR2DL4,NCBIGene:3805,NCBIGene:3805,kir,8,True
+env,NCBIGene:155971,NCBIGene:155971,gp120,8,False
+chondromalacia,MONDO:0002342,MESH:D002357,cartilage,8,False
+Nitrogen,CHEBI:17997,MESH:D009584,n,8,False
+alanine,UMLS:C0001898,MESH:D000409,ala,8,True
+RET,NCBIGene:5979,NCBIGene:5979,receptor tyrosine kinase,8,False
+Depressed mood,MONDO:0002050,MESH:D003866,depressed,8,True
+personality disorder,MONDO:0002028,MESH:D010554,aggressive,8,False
+Agt,NCBIGene:24179,NCBIGene:24179,angiotensin ii,8,True
+Delayed Emergence from Anesthesia,UMLS:C0520757,MESH:D055191,neuromuscular block,8,False
+LAURYL SULTAINE,CHEBI:75303,MESH:C034730,b12,8,False
+Mandibular Nerve Injuries,UMLS:C5197904,MESH:D000080902,nerve injury,8,False
+urea nitrate,UNII:DHJ35702MG,MESH:C530477,urea nitrogen,8,False
+CMPK1,NCBIGene:51727,NCBIGene:51727,ck,8,True
+precancerous condition,MONDO:0021074,MESH:D011230,carcinogenicity,8,False
+INHBE,NCBIGene:83729,NCBIGene:83729,activin,8,True
+HAO1,NCBIGene:54363,NCBIGene:54363,gox,8,True
+CD8A,NCBIGene:925,NCBIGene:925,cd8,8,True
+NPEPPS,NCBIGene:9520,NCBIGene:9520,psa,8,True
+PTPA,NCBIGene:5524,NCBIGene:5524,pp2a,8,True
+cardiomyopathy,MONDO:0004994,MESH:D009202,myocardial,8,True
+IFNA1,NCBIGene:3439,NCBIGene:3439,ifn,8,True
+Zinc,CHEBI:27363,MESH:D015032,zns,8,True
+heart disorder,MONDO:0005267,MESH:D006331,cardiac dysfunction,8,False
+Ggh,NCBIGene:25455,NCBIGene:25455,gh,8,True
+AKT1,NCBIGene:207,NCBIGene:207,rac,7,True
+LOC105243590,NCBIGene:105243590,NCBIGene:105243590,igg1,7,True
+TGFB1,NCBIGene:7040,NCBIGene:7040,tgfbeta,7,True
+lung disorder,MONDO:0005275,MESH:D008171,lung damage,7,True
+nervous system disorder,MONDO:0005071,MESH:D009422,dopaminergic,7,False
+myeloid tumor suppressor,MONDO:0011029,OMIM:601308,tumor suppressor,7,False
+neurodegenerative disease,MONDO:0005559,MESH:D009410,neuronal death,7,False
+Prkcg,NCBIGene:24681,NCBIGene:24681,pkc,7,True
+KDR,NCBIGene:3791,NCBIGene:3791,vegfr,7,True
+technetium atom,CHEBI:33353,MESH:D013667,tc,7,True
+HCFC1,NCBIGene:3054,NCBIGene:3054,vp16,7,False
+Actg2,NCBIGene:25365,NCBIGene:25365,alpha smooth muscle actin,7,True
+CEACAM3,NCBIGene:1084,NCBIGene:1084,cea,7,True
+KRT20,NCBIGene:54474,NCBIGene:54474,cd20,7,True
+Parkinson disease,MONDO:0005180,MESH:D010300,pd,7,True
+inborn mitochondrial metabolism disorder,MONDO:0004069,MESH:D028361,mitochondrial damage,7,True
+dideuterium,CHEBI:29294,MESH:D003903,d,7,False
+Chromium,CHEBI:28073,MESH:D002857,cr,7,True
+meningeal tuberculosis,MONDO:0006042,MESH:D014390,tb,7,False
+difluorine,CHEBI:30236,MESH:D005461,f,7,True
+"Malformations of Cortical Development, Group I",UMLS:C3850040,MESH:D065703,apoptosis,7,False
+psoriatic arthritis,MONDO:0011849,MESH:D015535,arthritic,7,False
+Syt1,NCBIGene:25716,NCBIGene:25716,p65,7,True
+coronary restenosis,MONDO:0005355,MESH:D023903,restenosis,7,False
+MT-TG,NCBIGene:4563,NCBIGene:4563,trna,7,False
+mucositis,MONDO:0020579,MESH:D052016,mucosal damage,7,False
+QRSL1,NCBIGene:55278,NCBIGene:55278,gata,7,True
+visual epilepsy,MONDO:0001386,MESH:D012640,convulsions,7,False
+"Thyroid Adenoma, Hyperfunctioning",UMLS:C1863960,MESH:C566386,thyrotoxicosis,7,False
+Lown-Ganong-Levine syndrome,MONDO:0007174,MESH:D008151,pr,7,False
+PCNA,NCBIGene:5111,NCBIGene:5111,cyclin,7,True
+severe acute respiratory syndrome,MONDO:0005091,MESH:D045169,sap,7,False
+Ergocalciferol,CHEBI:27300,MESH:D014807,vitamin d,7,True
+Muscle weakness,HP:0001324,MESH:D018908,weakness,7,False
+kidney disorder,MONDO:0005240,MESH:D007674,renal injury,7,True
+Hyperkinesia,HP:0002487,MESH:D006948,hyperactivity,7,False
+acute liver failure,MONDO:0019542,MESH:D017114,acute liver injury,7,True
+CXADRP1,NCBIGene:653108,NCBIGene:653108,car,7,True
+C5AR1,NCBIGene:728,NCBIGene:728,c5a,7,True
+hafnium atom,CHEBI:33343,MESH:D006195,hf,7,True
+Extravasation of Diagnostic and Therapeutic Materials,UMLS:C0015379,MESH:D005119,cin,7,False
+Nabiximols,CHEBI:67194,MESH:D002186,cannabinoid,7,True
+nitrogen dioxide,CHEBI:33101,MESH:D009585,no2,7,True
+cytokine release syndrome,MONDO:0600008,MESH:D000080424,inflammatory cytokines,7,False
+Mycoses,MONDO:0002041,MESH:D009181,fungal,7,False
+cognitive disorder,MONDO:0002039,MESH:D003072,cognitive deficits,7,True
+SNAR-E,NCBIGene:100170220,NCBIGene:100170220,snare,7,False
+Hydroxide ion,CHEBI:16234,MESH:C031356,oh,7,True
+"Lead Poisoning, Nervous System",UMLS:C0751859,MESH:D020263,damage,6,False
+psychiatric disorder,MONDO:0002025,MESH:D001523,behavioral sensitization,6,False
+FANCB,NCBIGene:2187,NCBIGene:2187,fab,6,True
+Alzheimer disease,MONDO:0004975,MESH:D000544,ad,6,True
+steroid,CHEBI:35341,MESH:D013256,steroid,6,True
+PIK3R1,NCBIGene:5295,NCBIGene:5295,pi 3 kinase,6,False
+PLEK,NCBIGene:5341,NCBIGene:5341,p47,6,True
+Worster-Drought syndrome,MONDO:0008503,MESH:C536747,drought,6,False
+Nuchal rigidity,HP:0031179,MESH:D008580,meningitis,6,False
+Tff2,NCBIGene:116592,NCBIGene:116592,sp,6,True
+RENBP,NCBIGene:5973,NCBIGene:5973,age,6,True
+systemic inflammatory response syndrome,EFO:1001478,MESH:D018746,inflammatory response,6,False
+Cadmium,CHEBI:22977,MESH:D002104,cd,6,True
+Epigallocatechin gallate,CHEBI:4806,MESH:C045651,gte,6,True
+Iodine,CHEBI:17606,MESH:D007455,i,6,True
+Asah1,NCBIGene:84431,NCBIGene:84431,ac,6,True
+brain disorder,MONDO:0005560,MESH:D001927,brain,6,False
+Hippocampal sclerosis,HP:0033715,MESH:D000092223,hippocampal damage,6,False
+Leucine,CHEBI:15603,MESH:D007930,l,6,True
+"6,11-dimethylbenzo(b)naphtho(2,3-d)thiophene",PUBCHEM.COMPOUND:36110,MESH:C082386,dmba,6,False
+neurodegenerative disease,MONDO:0005559,MESH:D009410,neuronal damage,6,False
+osteoglophonic dwarfism,MONDO:0008150,MESH:C536050,ogd,6,False
+kidney disorder,MONDO:0005240,MESH:D007674,renal dysfunction,6,False
+heart disorder,MONDO:0005267,MESH:D006331,cardiac,6,True
+hereditary breast ovarian cancer syndrome,DOID:5683,MESH:D061325,breast,6,False
+vision disorder,MONDO:0021084,MESH:D014786,blurred vision,6,False
+isotretinoin-like syndrome,MONDO:0009473,MESH:C535542,teratogenic,6,False
+RXRA,NCBIGene:6256,NCBIGene:6256,rxr,6,False
+familial renal glucosuria,MONDO:0009297,MESH:D006030,renal,6,False
+KITLG,NCBIGene:4254,NCBIGene:4254,scf,6,True
+Carbon dioxide,CHEBI:16526,MESH:D002245,co2,6,True
+AGT,NCBIGene:183,NCBIGene:183,angii,6,True
+GDE1,NCBIGene:51573,NCBIGene:51573,mir 16,6,False
+SUCLG1,NCBIGene:8802,NCBIGene:8802,galpha,6,True
+BRCA1,NCBIGene:672,NCBIGene:672,brca,6,True
+dehydroacetic acid,CHEBI:137426,MESH:C027493,dha,6,False
+tooth resorption,MONDO:0001670,MESH:D014091,resorption,6,False
+Depressed mood,MONDO:0002050,MESH:D003866,depressive,6,True
+drug-induced liver injury,MONDO:0005359,MESH:D056486,hepatic,6,False
+toxic or drug-related embryofetopathy,MONDO:0016677,MESH:D000014,birth defects,6,False
+autoinflammation-PLCG2-associated antibody deficiency-immune dysregulation,MONDO:0013944,OMIM:614878,immune dysregulation,6,False
+PGP,NCBIGene:283871,NCBIGene:283871,p gp,6,False
+phosphatidylinositol,CHEBI:28874,MESH:D010716,pi,6,True
+skin disorder,MONDO:0005093,MESH:D012871,skin reactions,6,False
+precancerous condition,MONDO:0021074,MESH:D011230,carcinogens,6,False
+monooxyethylene trimethylolpropane tristearate,PUBCHEM.COMPOUND:131613,MESH:C070243,mtt,6,True
+acute myeloid leukemia,MONDO:0018874,MESH:D015470,acute leukemia,6,True
+GSTK1,NCBIGene:373156,NCBIGene:373156,gst,6,True
+post operative nausea and vomiting,EFO:0004888,MESH:D020250,nausea vomiting,6,False
+cyclic hematopoiesis,MONDO:0008090,MESH:C536227,leucopenia,6,False
+heart disorder,MONDO:0005267,MESH:D006331,palpitations,6,True
+Muscle Atrophy,MONDO:0004323,MESH:D009133,muscle damage,6,False
+DCTN6,NCBIGene:10671,NCBIGene:10671,p27,6,True
+cardiomyopathy,MONDO:0004994,MESH:D009202,myocardial damage,6,False
+CD33,NCBIGene:945,NCBIGene:945,p67,6,True
+Actinium,CHEBI:33337,MESH:D000186,ac,6,True
+hereditary neutrophilia,MONDO:0008092,MESH:C563010,neutrophilia,6,False
+liver cirrhosis,MONDO:0005155,MESH:D008103,liver fibrosis,6,True
+Memory Disorders,UMLS:C0025261,MESH:D008569,memory impairment,6,False
+IL1A,NCBIGene:3552,NCBIGene:3552,interleukin 1,6,False
+membranous glomerulonephritis,MONDO:0005376,MESH:D015433,membrane,6,False
+APP,NCBIGene:351,NCBIGene:351,amyloid beta,6,False
+hypertrophic cardiomyopathy,MONDO:0005045,MESH:D002312,hypertrophic,6,False
+PTGDR,NCBIGene:5729,NCBIGene:5729,as1,6,True
+EIF3A,NCBIGene:8661,NCBIGene:8661,eif3,6,True
+CALM,NCBIGene:326597,NCBIGene:326597,calmodulin,5,True
+bacterial arthritis,MONDO:0004471,MESH:D001170,septic,5,False
+Anxa3,NCBIGene:25291,NCBIGene:25291,lc3,5,True
+COL11A2,NCBIGene:1302,NCBIGene:1302,parp,5,True
+bone marrow disorder,MONDO:0003225,MESH:D001855,bone marrow toxicity,5,False
+Neurologic Manifestations,UMLS:C0027854,MESH:D009461,deficits,5,True
+Retinal dysplasia,HP:0007973,MESH:D015792,dysplasia,5,False
+EIF2S2,NCBIGene:8894,NCBIGene:8894,eif2,5,True
+TOP2A,NCBIGene:7153,NCBIGene:7153,topoisomerase ii,5,False
+post operative nausea and vomiting,EFO:0004888,MESH:D020250,cinv,5,False
+CA2,NCBIGene:760,NCBIGene:760,ca2,5,True
+MS4A1,NCBIGene:931,NCBIGene:931,beta1,5,False
+DNA Virus Infections,UMLS:C0012922,MESH:D004266,dna,5,False
+cardiovascular disorder,MONDO:0004995,MESH:D002318,iraes,5,False
+inherited neurodegenerative disorder,MONDO:0024237,MESH:D020271,neurological diseases,5,False
+Nadide,CHEBI:13389,MESH:D009243,dpn,5,True
+recurrent hypersomnia,MONDO:0004617,MESH:D006970,somnolence,5,False
+atherosclerosis,MONDO:0005311,MESH:D050197,atherogenic,5,False
+psychiatric disorder,MONDO:0002025,MESH:D001523,psychiatric symptoms,5,False
+brain disorder,MONDO:0005560,MESH:D001927,brain lesions,5,False
+Lysophosphotidylserine,CHEBI:16412,MESH:D008070,lp,5,True
+Disease Resistance,MESH:D060467,MESH:D060467,resistance,5,False
+S100A10,NCBIGene:6281,NCBIGene:6281,p10,5,True
+promethium atom,CHEBI:33373,MESH:D011399,pm,5,True
+NFKB1,NCBIGene:4790,NCBIGene:4790,p50,5,True
+TUBA1B,NCBIGene:10376,NCBIGene:10376,alpha tubulin,5,True
+hypertension,MONDO:0005044,MESH:D006973,hypertensive,5,True
+Sleep Deprivation,UMLS:C0037316,MESH:D012892,dna fragmentation,5,False
+intestinal disorder,MONDO:0005020,MESH:D007410,intestinal injury,5,False
+endocrine system disorder,MONDO:0005151,MESH:D004700,endocrine disruptors,5,False
+Dextromethorphan,CHEBI:4470,MESH:D003915,dex,5,True
+psychiatric disorder,MONDO:0002025,MESH:D001523,locomotor sensitization,5,False
+prostatitis,MONDO:0005280,MESH:D011472,prostatic carcinoma,5,False
+oculocutaneous albinism type 3,MONDO:0008747,MESH:C537189,iii,5,False
+isotretinoin-like syndrome,MONDO:0009473,MESH:C535542,teratogen,5,False
+personality disorder,MONDO:0002028,MESH:D010554,aggression,5,False
+stroke disorder,MONDO:0005098,MESH:D020521,stroke,5,True
+cataract 46 juvenile-onset,MONDO:0008925,OMIM:212500,arrhythmic,5,False
+Epigallocatechin gallate,CHEBI:4806,MESH:C045651,green tea extract,5,False
+psychiatric disorder,MONDO:0002025,MESH:D001523,irritability,5,False
+TAFAZZIN,NCBIGene:6901,NCBIGene:6901,taz,5,True
+inborn error of immunity,MONDO:0003778,MESH:D007153,deficiency,5,False
+Htr2a,NCBIGene:29595,NCBIGene:29595,5 ht2,5,False
+3497,NCBIGene:3497,NCBIGene:3497,ige,5,True
+Iodine,CHEBI:17606,MESH:C000614960,125i,5,False
+Agt,NCBIGene:24179,NCBIGene:24179,aii,5,True
+Wounds and Injuries,UMLS:C0043251,MESH:D014947,trauma,5,True
+6-bromo-2-naphthyl sulfate,PUBCHEM.COMPOUND:195976,MESH:C072598,bn,5,False
+MUL1,NCBIGene:79594,NCBIGene:79594,e3 ubiquitin ligase,5,True
+neurodegenerative disease,MONDO:0005559,MESH:D009410,neuronal,5,False
+PRKAB1,NCBIGene:5564,NCBIGene:5564,ampk,5,True
+hemolytic-uremic syndrome,MONDO:0001549,MESH:D006463,uremic,5,False
+Hearing problem,MONDO:0021945,MESH:D006311,ototoxicity,5,False
+HSP90AA1,NCBIGene:3320,NCBIGene:3320,hsp90,5,True
+PTK2B,NCBIGene:2185,NCBIGene:2185,pkb,5,True
+Huntington disease,MONDO:0007739,MESH:D006816,hd,5,True
+HLA-G,NCBIGene:3135,NCBIGene:3135,beta 2 microglobulin,5,False
+Malic acid,CHEBI:6650,MESH:C030298,malate,5,False
+AGFG1,NCBIGene:3267,NCBIGene:3267,rab,5,True
+nasal disorder,MONDO:0002436,MESH:D009668,nasal symptoms,5,False
+urethra neoplasm,MONDO:0021239,MESH:D014523,urothelial carcinoma,5,False
+congenital hypothyroidism,MONDO:0018612,MESH:D003409,iodine deficiency,5,False
+Infection,UMLS:C3714514,MESH:D007239,infected,5,True
+Got2,NCBIGene:25721,NCBIGene:25721,ast,5,False
+cystic fibrosis,MONDO:0009061,MESH:D003550,cf,5,True
+mouth disorder,MONDO:0006858,MESH:D009059,mucosal lesions,5,False
+GH1,NCBIGene:2688,NCBIGene:2688,gh,5,True
+trauma to the abdomen,UMLS:C0848377,MESH:D000007,abdominal discomfort,5,False
+ATP,CHEBI:15422,MESH:D000255,atp,5,True
+Pla2g1b,NCBIGene:29526,NCBIGene:29526,phospholipase a2,5,True
+ACTA1,NCBIGene:58,NCBIGene:58,alpha sma,5,False
+PO-2,MESH:C093415,MESH:C093415,po2,5,False
+Hydrogen,CHEBI:18276,MESH:D006859,hydrogen,5,True
+FLNB,NCBIGene:2317,NCBIGene:2317,tap,5,True
+F3,NCBIGene:2152,NCBIGene:2152,tf,5,True
+neutrophil immunodeficiency syndrome,MONDO:0011988,MESH:C564275,neutrophil,5,False
+JPH3,NCBIGene:57338,NCBIGene:57338,hdl2,5,True
+ZNF763,NCBIGene:284390,NCBIGene:284390,dna binding protein,5,True
+Pentosephosphates,MESH:D010428,MESH:D010428,pentose phosphate,4,True
+Somatosensory Disorders,UMLS:C0752262,MESH:D020886,thermal injury,4,False
+Cyp21a1,NCBIGene:13079,NCBIGene:13079,cytochrome p 450,4,True
+Crtc2,NCBIGene:74343,NCBIGene:74343,mtorc2,4,False
+basal ganglia disorder,MONDO:0003996,MESH:D001480,extrapyramidal symptoms,4,False
+radium atom,CHEBI:33325,MESH:D011883,ra,4,True
+Ventricular Remodeling,MESH:D020257,MESH:D020257,cardiac remodeling,4,False
+acute liver failure,MONDO:0019542,MESH:D017114,ali,4,False
+SPI1,NCBIGene:6688,NCBIGene:6688,of,4,True
+mouth disorder,MONDO:0006858,MESH:D009059,cutaneous lesions,4,False
+cardiovascular disorder,MONDO:0004995,MESH:D002318,cardiovascular death,4,False
+urethra neoplasm,MONDO:0021239,MESH:D014523,uc,4,False
+PDLIM7,NCBIGene:9260,NCBIGene:9260,lmp1,4,True
+drug allergy,MONDO:0000775,MESH:D004342,allergic reaction,4,False
+urethra neoplasm,MONDO:0021239,MESH:D014523,urothelial cancer,4,False
+Hypoxemia,HP:0012418,MESH:D000860,hypoxia,4,True

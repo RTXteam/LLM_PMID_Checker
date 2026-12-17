@@ -1,0 +1,9 @@
+predicate,edges,pairs,pairs_with_abstract,pairs_title_only,edges_with_abstract,edges_with_one_pmid,median_pmids_per_edge,max_pmids_per_edge
+ALL,10798548,36288478,35399238,840705,10649412,7549431,1.0,27255
+biolink:related_to,5095679,17308230,16795347,480553,4994917,3542302,1.0,22950
+biolink:negatively_correlated_with,1896496,4488167,4469520,16473,1892926,1416257,1.0,8809
+biolink:positively_correlated_with,1770942,4047438,4038067,7485,1769107,1330660,1.0,7930
+biolink:treats_or_applied_or_studied_to_treat,1233578,7034122,6784562,240226,1208006,743260,1.0,15497
+biolink:causes,694069,3152687,3054511,95685,676806,432849,1.0,27255
+biolink:physically_interacts_with,102059,250489,249887,283,101925,79076,1.0,2109
+biolink:pharmacologically_interacts_with,5725,7345,7344,0,5725,5027,1.0,33

@@ -1,0 +1,6 @@
+synonym_list,mean_names,median_names,p99_names,max_names,nodes_with_one_name_or_none
+Node Normalizer labels,2.55,2.0,9.0,64,80496
++ MeSH / NCBI Gene,5.2,4.0,21.0,40,22954
+Node Normalizer + Babel only,8.33,5.0,45.0,100,32521
++ MeSH / NCBI Gene + Babel,8.93,6.0,48.0,100,18068
+"+ MeSH / NCBI Gene + Babel, no length limit",9.41,6.0,48.0,3126,18068

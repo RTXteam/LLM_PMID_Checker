@@ -1,0 +1,21 @@
+check,count,unit
+edges,10798548,edges
+edges whose subject or object is missing from nodes.jsonl,0,edges
+nodes used by no edge,0,nodes
+"duplicate (subject, predicate, object) triples",0,edges
+nodes with repeated entries in equivalent_identifiers,2146,nodes
+"self-loops: subject = object, always from two different PubTator concepts",317,edges
+symmetric predicates stored in both directions (A-B and B-A),8446,edge pairs
+"same two nodes positively AND negatively correlated, citing the same PMID",423,"(pair, PMID)"
+nodes named only by a number (the gene symbol is missing),95,nodes
+"  ... (edge, PMID) pairs that use them",45333,pairs
+nodes that merge two or more PubTator concepts,1140,nodes
+"  ... (edge, PMID) pairs with at least one such node",5576862,pairs
+'treats...' edges whose subject is not a ChemicalEntity (mostly proteins),53890,edges
+'causes' edges whose subject is not a ChemicalEntity (mostly proteins),32541,edges
+cited PMIDs that are not in PubMed (bulk files of 2026-11-03),8065,PMIDs
+cited PMIDs that PubMed has deleted,386,PMIDs
+edges with no PMID that resolves in PubMed,9525,edges
+edges whose PMIDs all lack an abstract,149136,edges
+PMIDs linked to MT-CO2 (NCBIGene:4513),10686,PMIDs
+  ... whose text mentions cyclooxygenase / prostaglandin and not cytochrome c oxidase or mitochondria,5428,PMIDs

@@ -1,0 +1,9 @@
+change,pairs,verdicts_changed,became_yes,stopped_being_yes,yes_change_points,lo,hi
+add the title,7000,13.6,353,314,1.11,0.02,2.2
+add MeSH / NCBI Gene synonyms,7000,16.69,598,265,7.73,6.39,9.08
+add Babel synonyms instead,7000,16.59,627,258,7.57,6.22,8.93
+add Babel on top of MeSH / NCBI Gene,7000,14.31,386,320,0.71,-0.4,1.83
+add the exact words PubTator tagged,7000,16.41,607,263,6.37,5.13,7.62
+use PubTator's relation definitions,7000,18.2,682,326,4.84,3.79,5.89
+nothing (repeat run),7000,12.64,307,297,-0.07,-1.07,0.93
+use the 20b model,6999,21.09,285,785,-8.42,-9.82,-7.02
