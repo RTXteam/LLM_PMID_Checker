@@ -1,0 +1,5 @@
+mention,all_pairs,among_no,yes_within
+both mentioned,79.61,45.67,71.11
+subject only,12.83,33.73,0.05
+object only,6.6,17.97,0.0
+neither,0.96,2.63,0.0

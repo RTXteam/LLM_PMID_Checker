@@ -1,0 +1,6 @@
+what,pct,lo,hi
+"supported, graded pairs only: human",50.0,37.8,62.1
+"supported, graded pairs only: LLM majority",52.0,39.9,64.0
+human minus LLM,-2.0,-13.1,9.1
+"human: supported, or related in some other way",62.7,51.0,74.5
+"supported, whole KG: LLM majority on 67,344 pairs, corrected with the grades",56.5,45.5,67.6

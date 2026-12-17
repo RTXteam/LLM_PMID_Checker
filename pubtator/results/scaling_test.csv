@@ -1,0 +1,10 @@
+model,concurrency,rows,seconds,rows_per_s,mean_prompt_tokens,mean_completion_tokens,note
+gpt-oss-20b,64,3000,378.3,7.93,1408,676,
+model,concurrency,rows,seconds,rows_per_s,mean_prompt_tokens,mean_completion_tokens,note
+gpt-oss-120b,64,1500,358.8,4.18,1405,533,
+gpt-oss-20b,128,3000,281.1,10.67,1413,670,
+gpt-oss-120b,128,1500,260.8,5.75,1406,545,
+gpt-oss-20b,256,3000,219.8,13.65,1404,658,
+gpt-oss-120b,256,1500,216.0,6.94,1409,530,
+gpt-oss-20b,512,3000,198.8,15.09,1410,654,
+gpt-oss-120b,512,1500,190.8,7.86,1413,528,

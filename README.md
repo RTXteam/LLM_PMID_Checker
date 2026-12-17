@@ -91,6 +91,10 @@ Each row represents one unique `(subject_curie, predicate, object_curie, PMID)` 
 | Object only mentioned | 2,909,116 | 10.9% |
 | Neither mentioned | 723,641 | 2.7% |
 
+## PubTator Evaluation
+
+[`pubtator/`](pubtator/) has an evaluation of the Translator PubTator KGX on a random sample of its edges: reports, the sampled edges, all verdicts, blind grades, and the code to reproduce them.
+
 ## How to Run
 
 ### 1. Install Dependencies

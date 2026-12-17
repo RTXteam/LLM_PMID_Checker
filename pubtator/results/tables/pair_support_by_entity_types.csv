@@ -1,0 +1,6 @@
+entity_types,judged,share_of_kg_pairs,yes,yes_lo,yes_hi
+chemical - chemical,14916,14.84,59.37,58.1,60.64
+chemical - disease,20196,31.64,51.39,50.6,52.17
+chemical - gene,10541,14.88,53.32,52.08,54.57
+disease - gene,8742,27.75,63.8,62.67,64.93
+gene - gene,12945,10.88,54.28,52.7,55.86

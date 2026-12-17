@@ -1,0 +1,6 @@
+run,n,accuracy,precision,recall,specificity
+120b_abstract,219,87.7,85.9,84.9,89.7
+120b_title_abstract,219,86.8,84.8,83.9,88.9
+120b_title_abstract_babel,219,87.2,84.9,84.9,88.9
+20b_abstract,219,86.3,87.1,79.6,91.3
+20b_title_abstract,219,84.5,83.9,78.5,88.9

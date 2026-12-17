@@ -1,0 +1,14 @@
+# secrets
+NCBI_key.txt
+# rebuilt by scripts/ (see README.md)
+/data/
+/models/
+/env/
+/.cache/
+/logs/
+/share/
+/grading/
+/results/judgments/
+/results/judge_check/
+/results/tables/votes_per_pair.csv
+__pycache__/

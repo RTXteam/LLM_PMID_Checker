@@ -1,0 +1,8 @@
+human,reason,rows
+maybe,different concept or wrong gene/name,1
+maybe,only hinted or hedged,10
+no,"both present, no relation stated",11
+no,different concept or wrong gene/name,18
+no,entity not in the text,1
+no,"related, but not in this way",40
+no,wrong sign or direction,2
