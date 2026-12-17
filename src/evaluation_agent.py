@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 class TripleEvaluation:
     """Result of triple evaluation against an abstract."""
     pmid: str
-    support: str = "no"  # "yes", "no", "maybe"
+    support: str = "no"  # "yes", "no", "maybe", or "error" (no usable LLM judgment)
     supporting_sentences: List[str] = field(default_factory=list)
     reasoning: str = ""
     subject_mentioned: bool = False
@@ -150,7 +150,7 @@ class EvaluationAgent:
             logger.error(f"Error evaluating PMID {pmid}: {e}")
             return TripleEvaluation(
                 pmid=pmid,
-                support="no",
+                support="error",
                 reasoning=f"Evaluation failed: {str(e)}",
             )
 
@@ -163,7 +163,7 @@ class EvaluationAgent:
         # New format: support + sentences
         support = result.get("support", "").lower().strip()
 
-        if support not in ("yes", "no", "maybe"):
+        if support not in ("yes", "no", "maybe", "error"):
             # Legacy fallback
             if result.get("is_supported"):
                 support = "yes"
@@ -173,8 +173,10 @@ class EvaluationAgent:
                 "missing_qualifier", "wrong_qualifier"
             ):
                 support = "maybe"
-            else:
+            elif "is_supported" in result or "evidence_category" in result:
                 support = "no"
+            else:
+                support = "error"  # the reply contained no verdict at all
 
         # Handle sentences field (new) vs supporting_sentence (legacy)
         sentences = result.get("sentences", [])

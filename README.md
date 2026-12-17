@@ -241,6 +241,8 @@ When using SQLite output (`.db`), rows without a cached abstract are written to 
 | `--names_file` | `curie_all_names.tsv` to supplement `--node_dict` with richer equivalent names |
 | `--predicate_file` | Biolink predicates TSV with predicate definitions (columns: `predicate`, `description`) |
 | `--max_concurrent` | Max concurrent requests (default: `MAX_CONCURRENT_REQUESTS` from `.env`) |
+| `--include_title` | Show the LLM the article title as well as the abstract (default: abstract only). Use it for text miners that read titles, e.g. PubTator |
+| `--pmid_cache` | Path to the PMID abstract cache (default: `data/pmid_cache.db`; can also be set with the `PMID_CACHE_DB` environment variable) |
 | `--overwrite` | Discard existing output and start fresh (default: auto-resume) |
 | `--verbose` / `-v` | Enable DEBUG logging |
 
@@ -304,6 +306,8 @@ The input file (Parquet or TSV) **must** contain these columns:
 
 Any additional columns are carried through to the output unchanged.
 
+Two optional columns, `subject_mentions` and `object_mentions` (pipe-separated), give the exact words a text miner tagged in that abstract. They are added to the equivalent names of that row only.
+
 ## Output Format
 
 Results are written to a **SQLite database** (`.db`, recommended) or a **TSV file** (`.tsv`), depending on the `--output` extension. Both formats contain all columns from the input plus these evaluation columns:
@@ -313,7 +317,7 @@ Results are written to a **SQLite database** (`.db`, recommended) or a **TSV fil
 | `subject_name` | text | Subject entity name from node dictionary (inserted after `subject_curie`) |
 | `predicted` | bool | Whether the triple is supported (`support == "yes"`) |
 | `object_name` | text | Object entity name from node dictionary (inserted after `object_curie`) |
-| `support` | text | `yes`, `no`, or `maybe` |
+| `support` | text | `yes`, `no`, or `maybe`; `error` if the LLM gave no usable verdict (failed call, empty or unreadable reply). Resuming a run with SQLite output retries the `error` rows |
 | `subject_mentioned` | bool | Whether the subject appears in the abstract |
 | `object_mentioned` | bool | Whether the object appears in the abstract |
 | `supporting_sentences` | text | Exact sentences from the abstract (pipe-separated with `" \| "`) |

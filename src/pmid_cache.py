@@ -1,4 +1,5 @@
 """Local database cache for PMID abstracts."""
+import os
 import sqlite3
 import logging
 from typing import Optional, Dict, List
@@ -23,12 +24,14 @@ class PMIDCache:
     # Thread-local storage for database connections
     _local = threading.local()
     
-    def __init__(self, db_path: str = "data/pmid_cache.db"):
+    def __init__(self, db_path: str = None):
         """Initialize the PMID cache.
         
         Args:
-            db_path: Path to the SQLite database file
+            db_path: Path to the SQLite database file. Defaults to the
+                PMID_CACHE_DB environment variable, else data/pmid_cache.db.
         """
+        db_path = db_path or os.getenv("PMID_CACHE_DB", "data/pmid_cache.db")
         self.db_path = db_path
         
         # Ensure the directory exists

@@ -75,7 +75,7 @@ class VLLMClient:
     def _extract_json_manually(self, content: str) -> Dict[str, Any]:
         """Manually extract JSON values when parsing fails."""
         result = {
-            "support": "no",
+            "support": "error",
             "sentences": [],
             "reasoning": "Manual extraction fallback",
             "subject_mentioned": False,
@@ -184,7 +184,7 @@ class VLLMClient:
 
             if not content or not content.strip():
                 return {
-                    "support": "no",
+                    "support": "error",
                     "sentences": [],
                     "reasoning": "Empty response from vLLM",
                     "subject_mentioned": False,
@@ -236,7 +236,7 @@ class VLLMClient:
                 return self._extract_json_manually(content)
             except Exception:
                 return {
-                    "support": "no",
+                    "support": "error",
                     "sentences": [],
                     "reasoning": f"LLM response not valid JSON: {content[:200]}...",
                 }

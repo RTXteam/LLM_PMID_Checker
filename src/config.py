@@ -32,6 +32,9 @@ class Settings(BaseModel):
     ncbi_email: Optional[str] = os.getenv("NCBI_EMAIL")
     ncbi_api_key: Optional[str] = os.getenv("NCBI_API_KEY")
     
+    # Show the LLM the article title together with the abstract (main.py --include_title)
+    include_title: bool = False
+
     # Request settings
     max_retries: int = 3
     request_timeout: int = 180

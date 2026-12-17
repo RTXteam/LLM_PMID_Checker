@@ -4,6 +4,7 @@ import argparse
 import asyncio
 import json
 import logging
+import os
 import sqlite3
 import sys
 import time
@@ -146,6 +147,23 @@ def _load_completed_keys(output_path: str, out_fmt: str,
     except Exception as e:
         print(f"Warning: could not load existing output for resume: {e}")
         return set()
+
+
+def _drop_error_rows(db_path: str, table_name: str) -> None:
+    """Delete rows with support='error' so that a resumed run retries them."""
+    if not Path(db_path).exists():
+        return
+    conn = sqlite3.connect(db_path)
+    try:
+        n = conn.execute(
+            f'DELETE FROM "{table_name}" WHERE support = \'error\'').rowcount
+        conn.commit()
+        if n:
+            print(f"Retrying {n:,} rows that ended in an error last time")
+    except sqlite3.OperationalError:
+        pass  # table does not exist yet
+    finally:
+        conn.close()
 
 
 class IncrementalWriter:
@@ -467,6 +485,13 @@ def _write_metrics_files(
 # Row evaluation
 # ---------------------------------------------------------------------------
 
+def _add_names(names: list, extra: str) -> list:
+    """Append pipe-separated extra names that are not in the list yet."""
+    known = {n.lower() for n in names}
+    return names + [n for n in dict.fromkeys((extra or '').split('|'))
+                    if n and n.lower() not in known]
+
+
 async def evaluate_single_row(evaluator, row: dict, row_idx: int,
                               total_rows: int, node_dict=None):
     """Evaluate a single row and return a dict of output columns only."""
@@ -493,6 +518,11 @@ async def evaluate_single_row(evaluator, row: dict, row_idx: int,
             on = node_dict.get_all_names(object_curie)
             if on:
                 object_names = on
+
+        # Optional input columns: the exact words the text miner tagged in this abstract
+        # (pipe-separated). They are added to the equivalent names of this row only.
+        subject_names = _add_names(subject_names, row.get('subject_mentions'))
+        object_names = _add_names(object_names, row.get('object_mentions'))
 
         start = time.time()
 
@@ -532,7 +562,7 @@ async def evaluate_single_row(evaluator, row: dict, row_idx: int,
 def _error_output(reasoning: str, runtime: float) -> dict:
     return {
         'predicted': False,
-        'support': 'no',
+        'support': 'error',
         'subject_mentioned': False,
         'object_mentioned': False,
         'supporting_sentences': '',
@@ -602,6 +632,8 @@ async def run_batch(input_file: str, db_path: str, val_model: str, *,
             Path(db_path).stem + "_no_abstract.tsv"
         )
     if not overwrite:
+        if out_fmt == 'db':
+            _drop_error_rows(db_path, table_name)
         completed_keys = _load_completed_keys(db_path, out_fmt, table_name)
     if completed_keys:
         is_resume = True
@@ -841,7 +873,7 @@ async def run_batch(input_file: str, db_path: str, val_model: str, *,
             .iter_rows()
         )
         print(f"\nSupport distribution (all {total_done:,} rows):")
-        for val in ('yes', 'maybe', 'no'):
+        for val in ('yes', 'maybe', 'no', 'error'):
             print(f"  {val}: {support_counts.get(val, 0)}")
 
         if 'ground_truth' in df_full.columns:
@@ -936,6 +968,10 @@ Examples:
                         help='Path to biolink predicates TSV (columns: predicate, description)')
     parser.add_argument('--max_concurrent', type=int, default=None,
                         help=f'Max concurrent requests (default: {settings.max_concurrent_requests})')
+    parser.add_argument('--include_title', action='store_true',
+                        help='Show the LLM the article title as well as the abstract')
+    parser.add_argument('--pmid_cache', default=None,
+                        help='Path to the PMID abstract cache (default: data/pmid_cache.db)')
     parser.add_argument('--overwrite', action='store_true',
                         help='Discard existing output and start fresh (default: auto-resume)')
     parser.add_argument('--verbose', '-v', action='store_true',
@@ -961,6 +997,10 @@ Examples:
         except ValueError as e:
             print(f"Error: {e}", file=sys.stderr)
             sys.exit(1)
+
+    settings.include_title = args.include_title
+    if args.pmid_cache:
+        os.environ['PMID_CACHE_DB'] = args.pmid_cache
 
     rc = asyncio.run(run_batch(
         input_file=args.input,

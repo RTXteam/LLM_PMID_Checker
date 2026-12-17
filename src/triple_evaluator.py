@@ -161,14 +161,14 @@ class TripleEvaluatorSystem:
             data = abstract_data.get(pmid)
             if not data:
                 evaluations.append(TripleEvaluation(
-                    pmid=pmid, support="no",
+                    pmid=pmid, support="error",
                     reasoning="PMID not found in results",
                 ))
                 continue
             if data.error:
                 logger.warning(f"Error for PMID {pmid}: {data.error}")
                 evaluations.append(TripleEvaluation(
-                    pmid=pmid, support="no",
+                    pmid=pmid, support="error",
                     reasoning=f"Error: {data.error}",
                 ))
                 continue
@@ -178,7 +178,13 @@ class TripleEvaluatorSystem:
                     reasoning="No abstract available",
                 ))
                 continue
-            valid_abstracts.append((pmid, data.title, data.abstract))
+            text = data.abstract
+            if settings.include_title and data.title.strip():
+                # Text miners such as PubTator read title + abstract, so a relation
+                # may be stated only in the title. The combined text is used both in
+                # the prompt and when verifying the quoted sentences.
+                text = f"TITLE: {data.title.strip()}\nABSTRACT: {data.abstract}"
+            valid_abstracts.append((pmid, data.title, text))
 
         # Step 3: Evaluate valid abstracts concurrently
         if valid_abstracts:
@@ -203,7 +209,7 @@ class TripleEvaluatorSystem:
                     except Exception as e:
                         logger.error(f"Failed to evaluate PMID {pmid}: {e}")
                         return TripleEvaluation(
-                            pmid=pmid, support="no",
+                            pmid=pmid, support="error",
                             reasoning=f"Evaluation failed: {str(e)}",
                         )
 
