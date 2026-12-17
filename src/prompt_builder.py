@@ -102,8 +102,12 @@ def _extract_triple_info(triple: Union[List[str], 'TripleData']) -> dict:
 
 
 def _strip_biolink_prefix(predicate: str) -> str:
-    """Strip 'biolink:' prefix and convert underscores to spaces."""
-    name = predicate.removeprefix("biolink:")
+    """Strip the namespace prefix (e.g. 'biolink:') and convert underscores to spaces.
+
+    Predicates from other vocabularies, e.g. a text miner's own relation types
+    such as 'pubtator:inhibit', are shown the same way.
+    """
+    name = predicate.split(":", 1)[-1]
     return name.replace("_", " ")
 
 
