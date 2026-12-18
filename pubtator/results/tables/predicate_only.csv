@@ -1,0 +1,9 @@
+predicate,all_pairs,all_pairs_lo,all_pairs_hi,all_pairs_n,entities_given,entities_given_lo,entities_given_hi,entities_given_n,entities_accepted,entities_accepted_lo,entities_accepted_hi,entities_accepted_n,both_entities_accepted_pct
+ALL (weighted),58.53,58.04,59.02,67344,63.62,62.17,65.06,7000,72.73,72.3,73.15,55068,80.4
+related_to,72.52,71.65,73.39,10000,79.4,76.89,81.91,1000,90.04,89.38,90.69,8051,80.51
+negatively_correlated_with,34.22,33.29,35.15,10000,35.2,32.24,38.16,1000,39.26,38.23,40.28,8717,87.17
+positively_correlated_with,46.17,45.19,47.15,10000,46.1,43.01,49.19,1000,53.11,52.06,54.16,8693,86.93
+treats_or_applied_or_studied_to_treat,57.61,56.64,58.58,10000,63.1,60.11,66.09,1000,73.89,72.92,74.87,7776,77.76
+causes,36.15,35.21,37.09,10000,43.7,40.62,46.78,1000,53.66,52.47,54.85,6696,66.96
+physically_interacts_with,52.6,51.64,53.56,10000,52.8,49.71,55.89,1000,64.72,63.7,65.74,8126,81.26
+pharmacologically_interacts_with,24.59,24.59,24.59,7344,21.7,19.32,24.08,1000,25.77,25.77,25.77,7009,95.44

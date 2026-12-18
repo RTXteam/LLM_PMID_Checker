@@ -1,0 +1,5 @@
+synonym_list,entity_found_literally,both_entities_found
+Node Normalizer labels,62.4,39.2
++ MeSH / NCBI Gene,83.6,69.6
+Node Normalizer + Babel only,83.5,69.3
++ MeSH / NCBI Gene + Babel,88.2,77.4

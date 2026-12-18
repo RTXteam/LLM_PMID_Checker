@@ -1,0 +1,13 @@
+run,gpus,rows,rows_per_s_per_gpu,days_for_whole_kg_on_2_gpus
+babel_120b,2,7000,7.73,26.51
+babel_only_120b,2,7000,7.95,25.77
+control_babel,2,2087,10.78,18.99
+control_basic,2,2087,14.91,13.74
+control_enriched,2,2087,14.04,14.59
+main_120b,2,122961,9.79,20.92
+mentions_120b,2,7000,9.54,21.48
+pubtator_defs_120b,2,7000,9.83,20.85
+repeat_120b,2,7000,9.7,21.11
+title_120b,1,7000,8.06,25.43
+title_syn_20b,1,7000,16.1,12.73
+upstream_120b,1,7000,9.72,21.07

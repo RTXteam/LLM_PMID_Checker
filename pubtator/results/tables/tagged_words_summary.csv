@@ -1,0 +1,5 @@
+synonym_list,tagged_word_in_list,tagged_word_in_list_when_llm_says_absent
+Node Normalizer labels,60.6,7.4
++ MeSH / NCBI Gene,82.3,22.2
+Node Normalizer + Babel only,81.9,31.0
++ MeSH / NCBI Gene + Babel,87.1,32.7

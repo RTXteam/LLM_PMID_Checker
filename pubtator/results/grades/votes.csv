@@ -1,0 +1,4 @@
+rows,what,one_pass_agrees,majority_agrees
+140,all graded pairs,85.3,87.1
+127,LLM sure (yes in <20% or >80% of 30 repeats),87.8,88.2
+13,LLM unsure (yes in 20-80%),61.5,76.9

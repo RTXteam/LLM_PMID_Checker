@@ -1,0 +1,8 @@
+human,both entities,entity missing
+"both present, no relation stated",11,0
+different concept or wrong gene/name,3,16
+entity not in the text,0,1
+only hinted or hedged,10,0
+"related, but not in this way",36,4
+wrong sign or direction,1,1
+yes,54,3
