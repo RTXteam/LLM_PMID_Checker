@@ -1,0 +1,8 @@
+predicate,graded,astra_yes,gpt_oss_yes,model_yes,gpt_oss_agrees,model_agrees
+related_to,20,50.0,55.0,60.0,75.0,80.0
+negatively_correlated_with,20,50.0,40.0,10.0,90.0,60.0
+positively_correlated_with,20,40.0,35.0,15.0,95.0,75.0
+treats_or_applied_or_studied_to_treat,20,65.0,70.0,60.0,95.0,95.0
+causes,20,30.0,35.0,30.0,85.0,90.0
+physically_interacts_with,20,45.0,55.0,45.0,90.0,90.0
+pharmacologically_interacts_with,20,5.0,25.0,5.0,80.0,100.0

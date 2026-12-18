@@ -1,0 +1,9 @@
+predicate,both_found_gpt_oss,yes_if_both_found_gpt_oss,both_found_model,yes_if_both_found_model
+ALL (weighted),80.2,71.9,86.8,59.4
+related_to,80.4,89.3,86.6,85.1
+negatively_correlated_with,86.7,38.3,92.3,8.3
+positively_correlated_with,86.8,51.7,91.6,13.1
+treats_or_applied_or_studied_to_treat,77.4,73.3,84.9,69.2
+causes,66.7,53.0,77.6,40.7
+physically_interacts_with,81.4,63.7,88.1,50.1
+pharmacologically_interacts_with,95.4,25.6,96.9,11.7

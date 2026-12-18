@@ -1,0 +1,5 @@
+test,judge,n,agree_one_pass,agree,lo,hi,precision,recall,only_this_one_right,p_value
+140 pairs graded by Astra 6.3 Max,gpt-oss-120b,140,85.61,87.14,80.59,91.71,80.95,89.47,14,0.54
+140 pairs graded by Astra 6.3 Max,qwen3.8-27b,140,84.39,84.29,77.35,89.39,88.89,70.18,10,0.54
+219 labeled triples,gpt-oss-120b,219,87.21,87.21,82.14,91.0,84.95,84.95,7,0.77
+219 labeled triples,qwen3.8-27b,219,86.3,86.3,81.12,90.23,83.87,83.87,5,0.77

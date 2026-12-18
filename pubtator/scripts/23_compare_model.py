@@ -92,6 +92,8 @@ ref_deep, ref_wide = passes(f"{J}/votes", "deep", 9), passes(f"{J}/votes", "wide
 new_deep = passes(M, "deep", args.votes)
 ref9 = pd.concat([ref_deep, ref_wide])
 new1 = pd.concat([new_deep.r01, load(f"{M}/wide/r01")]).reindex(ref9.index)
+NV = min(args.votes, new_deep.shape[1])    # same number of votes for both models in the majority/stability tables
+ref_deep, new_deep = ref_deep.iloc[:, :NV], new_deep.iloc[:, :NV]
 assert new1.notna().all() and len(new1) == 67344
 w = weights(ref9.index)
 pred = ref9.index.get_level_values("predicate")
@@ -123,7 +125,7 @@ save(rows, "majority_rates_7000_pairs")
 # 3. agreement pair by pair, next to gpt-oss against itself
 rows = []
 for name, a, b, ww in [("model vs gpt-oss, one pass", new1, ref9.r01, w), ("gpt-oss vs gpt-oss, two passes", ref9.r02, ref9.r01, w),
-                       ("model vs model, two passes", new_deep.r02, new_deep.r01, weights(new_deep.index)), ("model vs gpt-oss, majority of 9", new_maj, ref_maj, wd)]:
+                       ("model vs model, two passes", new_deep.r02, new_deep.r01, weights(new_deep.index)), (f"model vs gpt-oss, majority of {NV}", new_maj, ref_maj, wd)]:
     b = b.reindex(a.index)
     rows.append(dict(comparison=name, pairs=len(a), same_verdict=100 * (ww.reindex(a.index) * (a == b)).sum(), same_supported_or_not=100 * (ww.reindex(a.index) * ((a == "yes") == (b == "yes"))).sum(),
                      kappa=cohen_kappa_score(a, b)))

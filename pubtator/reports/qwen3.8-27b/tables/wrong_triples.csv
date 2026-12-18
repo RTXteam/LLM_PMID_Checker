@@ -1,0 +1,3 @@
+judge,wrong_triples,accepted_yes,yes_or_maybe
+gpt-oss-120b,2087,0.14,0.38
+qwen3.8-27b,2087,0.24,0.91

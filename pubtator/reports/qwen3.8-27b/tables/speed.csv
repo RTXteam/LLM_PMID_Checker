@@ -1,0 +1,3 @@
+model,judgments_per_s_both_gpus,mean_output_tokens,days_for_whole_kgx
+gpt-oss-120b,15.72,523.86,26.07
+qwen3.8-27b,1.94,1597.44,211.37

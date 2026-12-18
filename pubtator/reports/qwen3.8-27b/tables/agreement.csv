@@ -1,0 +1,5 @@
+comparison,pairs,same_verdict,same_supported_or_not,kappa
+"model vs gpt-oss, one pass",67344,75.7,81.34,0.56
+"gpt-oss vs gpt-oss, two passes",67344,87.59,90.85,0.78
+"model vs model, two passes",7000,87.4,93.1,0.79
+"model vs gpt-oss, majority of 7",7000,77.46,81.73,0.59
