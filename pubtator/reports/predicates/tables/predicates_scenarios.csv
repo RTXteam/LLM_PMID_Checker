@@ -1,0 +1,9 @@
+scenario,subset,supported,lo,hi
+current mapping,all pairs,57.07,56.09,58.05
+current mapping,both entities found,71.73,70.88,72.57
+PubTator's own relation types and definitions,all pairs,61.37,60.39,62.35
+PubTator's own relation types and definitions,both entities found,74.5,73.61,75.39
+proposed Biolink mapping,all pairs,62.97,61.99,63.96
+proposed Biolink mapping,both entities found,78.4,77.56,79.24
+biolink:related_to for every relation type (ceiling),all pairs,71.44,70.48,72.4
+biolink:related_to for every relation type (ceiling),both entities found,87.68,86.91,88.46

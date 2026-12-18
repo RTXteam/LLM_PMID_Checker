@@ -71,3 +71,20 @@ python -I scripts/12_kgx_audit.py; python -I scripts/13_synonym_coverage.py; pyt
 ```
 
 followed by the analysis scripts of section 1 and `python -I scripts/20_share_bundle.py` for the report figures.
+
+## 4. The predicate-mapping experiment (reports/predicates/)
+
+`reports/predicates/predicate_mapping.md` asks whether other predicates for the PubTator edges would be better
+supported by the abstracts (requested by Matt Brush). Each sampled pair was judged once under its current Biolink
+predicate, under PubTator's own relation type with PubTator's own definition, and under several Biolink alternatives.
+
+Reproduce the report tables and figure from the stored verdicts (after the restore in section 1):
+
+```bash
+python -I scripts/27_analyze_predicates.py   # results/tables/predicates_*.csv and results/figures/predicates.png
+```
+
+To rebuild the experiment from the KGX instead: `scripts/24_pubtator_relations.py` recovers each pair's PubTator
+relation type from `relation2pubtator3.gz`, `scripts/25_predicate_experiment.py` builds the candidate predicates and
+their definitions (PubTator's Table 2 and Biolink 4.4.3), `scripts/26_run_predicates.sh` runs the judging on a vLLM
+server, and `scripts/27_analyze_predicates.py` analyses it.

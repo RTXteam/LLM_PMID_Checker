@@ -16,7 +16,7 @@ Output: sample/pairs.parquet            122,961 (edge, PMID) pairs and which sam
         sample/population.csv           number of pairs and edges per predicate in the whole KGX
         grades/astra_6.3_max.csv        the 140 blind grades
         verdicts/<model>.parquet        run, row of the pair, verdict, entity-mention flags
-        verdicts/labeled.csv            verdicts on the labeled triples, all models
+        verdicts/labeled.csv            verdicts on the labeled triples (labeled_<model>.csv for a compared model)
 """
 import argparse
 import csv
@@ -34,6 +34,7 @@ KEY = ["subject_curie", "predicate", "object_curie", "PMID"]
 S = f"{ROOT}/data/samples"
 ap = argparse.ArgumentParser()
 ap.add_argument("--model")
+ap.add_argument("--predicates", action="store_true", help="pack the predicate-mapping experiment")
 ap.add_argument("--out", default=ROOT, help="folder that receives sample/, grades/ and verdicts/")
 args = ap.parse_args()
 for d in ("sample/judge_check", "grades", "verdicts"):
@@ -61,10 +62,26 @@ def pack_runs(runs, target):
 
 
 J = f"{ROOT}/results/judgments"
+if args.predicates:
+    # arms are stored by their row in predicate_arms.parquet (pandas preserves the file order)
+    arms = pd.read_parquet(f"{S}/predicate_arms.parquet").reset_index().rename(columns={"index": "row"})
+    d = pd.concat([pd.read_sql("SELECT subject_curie, predicate, object_curie, PMID, support, subject_mentioned = 'True' AS subject_mentioned, "
+                               "object_mentioned = 'True' AS object_mentioned FROM evaluations", sqlite3.connect(f"file:{f}?mode=ro", uri=True))
+                   for f in sorted(glob.glob(f"{J}/predicates/r01/shard*.db"))])
+    m = d.merge(arms[["row"] + KEY], on=KEY)
+    assert len(m) == len(d), "verdicts did not all map to an arm"
+    v = m[["row", "support", "subject_mentioned", "object_mentioned"]].astype({"row": "int32", "subject_mentioned": bool, "object_mentioned": bool}).sort_values("row")
+    v.to_parquet(f"{args.out}/verdicts/predicates.parquet", compression="zstd", compression_level=19, index=False)
+    shutil.copy(f"{S}/predicate_arms.parquet", f"{args.out}/sample/predicate_arms.parquet")
+    print(f"predicates.parquet {len(v):,} verdicts, {os.path.getsize(args.out + '/verdicts/predicates.parquet') / 1e6:.2f} MB")
+    raise SystemExit
+
 if args.model:
     base = f"{J}/models/{args.model}"
     runs = {os.path.relpath(d, base): d for d in sorted(glob.glob(f"{base}/control") + glob.glob(f"{base}/*/r*")) if glob.glob(f"{d}/shard*.db")}
     pack_runs(runs, f"{args.out}/verdicts/{args.model}.parquet")
+    pd.read_sql("SELECT subject_curie, predicate, object_curie, PMID, ground_truth, support FROM evaluations", sqlite3.connect(f"{base}/labeled.db")).assign(
+        run=args.model).to_csv(f"{args.out}/verdicts/labeled_{args.model}.csv", index=False)
     raise SystemExit
 
 con.execute(f"""COPY (

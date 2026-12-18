@@ -1,0 +1,103 @@
+relation,kgx_pairs,predicate,role,subset,pairs,yes,yes_lo,yes_hi,maybe,no,vs_current,vs_current_lo,vs_current_hi,share_of_relation,extra_supported_kgx_pairs
+associate,16377669,biolink:related_to,current,all pairs,2500,70.64,68.82,72.39,4.8,24.56,0.0,0.0,0.0,100.0,0
+associate,16377669,pubtator:associate,pubtator,all pairs,2500,71.16,69.35,72.9,5.32,23.52,0.52,-0.68,1.72,100.0,85164
+associate,16377669,biolink:condition_associated_with_gene,alternative,all pairs,1237,65.8,63.12,68.4,7.52,26.68,0.65,-1.12,2.41,49.48,52409
+associate,16377669,biolink:associated_with,alternative,all pairs,2500,50.96,49.0,52.92,9.28,39.76,-19.68,-21.48,-17.88,100.0,-3223125
+treat,6358402,biolink:treats_or_applied_or_studied_to_treat,current,all pairs,2500,57.44,55.49,59.37,8.6,33.96,0.0,0.0,0.0,100.0,0
+treat,6358402,pubtator:treat,pubtator,all pairs,2500,48.44,46.48,50.4,12.84,38.72,-9.0,-10.51,-7.49,100.0,-572256
+treat,6358402,biolink:studied_to_treat,alternative,all pairs,2498,50.0,48.04,51.96,8.73,41.27,-7.41,-8.99,-5.82,99.92,-470522
+treat,6358402,biolink:ameliorates_condition,alternative,all pairs,2500,42.08,40.16,44.03,15.84,42.08,-15.36,-17.1,-13.62,100.0,-976651
+treat,6358402,biolink:treats,alternative,all pairs,2500,28.36,26.63,30.16,32.96,38.68,-29.08,-31.06,-27.1,100.0,-1849023
+treat,6358402,biolink:related_to,baseline,all pairs,2500,64.8,62.91,66.65,9.84,25.36,7.36,5.64,9.08,100.0,467978
+negative_correlate,3847002,biolink:negatively_correlated_with,current,all pairs,2500,31.72,29.92,33.57,8.12,60.16,0.0,0.0,0.0,100.0,0
+negative_correlate,3847002,pubtator:negative_correlate,pubtator,all pairs,2500,61.28,59.35,63.17,4.64,34.08,29.56,27.65,31.47,100.0,1137174
+negative_correlate,3847002,biolink:associated_with,alternative,all pairs,2500,50.12,48.16,52.08,6.8,43.08,18.4,16.28,20.52,100.0,707848
+negative_correlate,3847002,qualified:decreases_activity_or_abundance_of,alternative,all pairs,2500,45.92,43.97,47.88,4.96,49.12,14.2,12.07,16.33,100.0,546274
+negative_correlate,3847002,biolink:correlated_with,alternative,all pairs,2500,6.48,5.58,7.51,5.16,88.36,-25.24,-27.04,-23.44,100.0,-970983
+negative_correlate,3847002,biolink:related_to,baseline,all pairs,2500,84.12,82.64,85.5,3.64,12.24,52.4,50.34,54.46,100.0,2015829
+positive_correlate,3271633,biolink:positively_correlated_with,current,all pairs,2500,42.2,40.28,44.15,9.48,48.32,0.0,0.0,0.0,100.0,0
+positive_correlate,3271633,pubtator:positive_correlate,pubtator,all pairs,2500,64.2,62.3,66.06,5.0,30.8,22.0,20.2,23.8,100.0,719759
+positive_correlate,3271633,biolink:associated_with,alternative,all pairs,2500,63.2,61.29,65.07,8.32,28.48,21.0,18.94,23.06,100.0,687043
+positive_correlate,3271633,qualified:increases_activity_or_abundance_of,alternative,all pairs,2500,43.56,41.63,45.51,5.48,50.96,1.36,-0.8,3.52,100.0,44494
+positive_correlate,3271633,biolink:correlated_with,alternative,all pairs,2500,12.52,11.28,13.88,7.96,79.52,-29.68,-31.67,-27.69,100.0,-971021
+positive_correlate,3271633,biolink:related_to,baseline,all pairs,2500,85.72,84.29,87.04,2.96,11.32,43.52,41.49,45.55,100.0,1423815
+cause,2916486,biolink:causes,current,all pairs,2500,35.2,33.35,37.09,16.6,48.2,0.0,0.0,0.0,100.0,0
+cause,2916486,pubtator:cause,pubtator,all pairs,2500,38.84,36.95,40.77,13.12,48.04,3.64,2.32,4.96,100.0,106160
+cause,2916486,biolink:associated_with_increased_likelihood_of,alternative,all pairs,2500,46.24,44.29,48.2,11.12,42.64,11.04,9.35,12.73,100.0,321980
+cause,2916486,biolink:contributes_to,alternative,all pairs,2500,43.68,41.75,45.63,12.84,43.48,8.48,7.0,9.96,100.0,247318
+cause,2916486,biolink:has_adverse_event,alternative,all pairs,2407,41.79,39.84,43.78,11.8,46.41,6.77,5.2,8.34,96.28,190155
+cause,2916486,biolink:related_to,baseline,all pairs,2500,58.08,56.13,60.0,7.64,34.28,22.88,20.95,24.81,100.0,667292
+stimulate,718673,biolink:positively_correlated_with,current,all pairs,1772,53.44,51.11,55.76,6.77,39.79,0.0,0.0,0.0,100.0,0
+stimulate,718673,pubtator:stimulate,pubtator,all pairs,1772,54.68,52.36,56.99,2.65,42.66,1.24,-0.38,2.87,100.0,8923
+stimulate,718673,biolink:condition_associated_with_gene,alternative,all pairs,1772,67.16,64.93,69.3,3.05,29.8,13.71,11.81,15.62,100.0,98554
+stimulate,718673,biolink:associated_with,alternative,all pairs,1772,62.53,60.25,64.75,4.68,32.79,9.09,7.35,10.82,100.0,65297
+stimulate,718673,qualified:increases_activity_or_abundance_of,alternative,all pairs,1772,32.9,30.75,35.12,16.25,50.85,-20.54,-22.83,-18.25,100.0,-147628
+stimulate,718673,biolink:related_to,baseline,all pairs,1772,68.06,65.85,70.19,2.93,29.01,14.62,12.72,16.52,100.0,105043
+inhibit,562069,biolink:negatively_correlated_with,current,all pairs,1254,38.28,35.63,41.0,8.85,52.87,0.0,0.0,0.0,100.0,0
+inhibit,562069,pubtator:inhibit,pubtator,all pairs,1254,34.05,31.48,36.72,2.63,63.32,-4.23,-6.28,-2.17,100.0,-23756
+inhibit,562069,biolink:condition_associated_with_gene,alternative,all pairs,1254,67.94,65.31,70.47,3.67,28.39,29.67,26.99,32.34,100.0,166738
+inhibit,562069,biolink:associated_with,alternative,all pairs,1254,56.38,53.62,59.1,6.78,36.84,18.1,15.59,20.61,100.0,101746
+inhibit,562069,qualified:decreases_activity_or_abundance_of,alternative,all pairs,1254,23.13,20.88,25.54,10.05,66.83,-15.15,-17.57,-12.73,100.0,-85162
+inhibit,562069,biolink:related_to,baseline,all pairs,1254,70.26,67.67,72.72,3.35,26.4,31.98,29.21,34.74,100.0,179737
+interact,248976,biolink:physically_interacts_with,current,all pairs,2500,52.08,50.12,54.03,5.92,42.0,0.0,0.0,0.0,100.0,0
+interact,248976,pubtator:interact,pubtator,all pairs,2500,57.52,55.57,59.44,4.84,37.64,5.44,4.3,6.58,100.0,13544
+interact,248976,biolink:interacts_with,alternative,all pairs,2500,67.6,65.74,69.41,4.24,28.16,15.52,13.95,17.09,100.0,38641
+interact,248976,biolink:directly_physically_interacts_with,alternative,all pairs,2500,49.04,47.08,51.0,6.2,44.76,-3.04,-4.12,-1.96,100.0,-7569
+interact,248976,biolink:affects,alternative,all pairs,2500,33.56,31.74,35.43,11.04,55.4,-18.52,-20.61,-16.43,100.0,-46110
+interact,248976,biolink:related_to,baseline,all pairs,2500,77.8,76.13,79.39,2.28,19.92,25.72,23.9,27.54,100.0,64037
+drug_interact,7231,biolink:pharmacologically_interacts_with,current,all pairs,2500,25.16,23.5,26.9,5.88,68.96,0.0,0.0,0.0,100.0,0
+drug_interact,7231,pubtator:drug_interact,pubtator,all pairs,2500,16.84,15.42,18.36,4.56,78.6,-8.32,-9.76,-6.88,100.0,-602
+drug_interact,7231,biolink:interacts_with,alternative,all pairs,2500,84.76,83.3,86.12,2.64,12.6,59.6,57.63,61.57,100.0,4310
+drug_interact,7231,biolink:associated_with,alternative,all pairs,2500,40.2,38.29,42.14,7.92,51.88,15.04,12.95,17.13,100.0,1088
+drug_interact,7231,biolink:related_to,baseline,all pairs,2500,93.96,92.96,94.83,0.68,5.36,68.8,66.96,70.64,100.0,4975
+associate,16377669,biolink:related_to,current,both entities found,1995,88.52,87.05,89.85,5.81,5.66,0.0,0.0,0.0,100.0,0
+associate,16377669,pubtator:associate,pubtator,both entities found,1995,86.87,85.31,88.28,6.47,6.67,-1.65,-3.0,-0.31,100.0,-270909
+associate,16377669,biolink:condition_associated_with_gene,alternative,both entities found,932,84.87,82.43,87.03,9.23,5.9,-1.61,-3.72,0.5,49.48,-130424
+associate,16377669,biolink:associated_with,alternative,both entities found,1995,63.01,60.87,65.1,11.13,25.86,-25.51,-27.66,-23.37,100.0,-4178563
+treat,6358402,biolink:treats_or_applied_or_studied_to_treat,current,both entities found,1938,74.05,72.05,75.95,9.18,16.77,0.0,0.0,0.0,100.0,0
+treat,6358402,pubtator:treat,pubtator,both entities found,1938,60.94,58.75,63.09,15.17,23.89,-13.11,-14.94,-11.27,100.0,-833351
+treat,6358402,biolink:studied_to_treat,alternative,both entities found,1936,62.71,60.53,64.83,10.28,27.01,-11.31,-13.24,-9.38,99.92,-718686
+treat,6358402,biolink:ameliorates_condition,alternative,both entities found,1938,52.63,50.41,54.85,18.37,29.0,-21.41,-23.52,-19.31,100.0,-1361577
+treat,6358402,biolink:treats,alternative,both entities found,1938,35.86,33.76,38.02,40.04,24.1,-38.18,-40.55,-35.81,100.0,-2427873
+treat,6358402,biolink:related_to,baseline,both entities found,1938,80.96,79.15,82.65,11.56,7.48,6.91,4.81,9.02,100.0,439642
+negative_correlate,3847002,biolink:negatively_correlated_with,current,both entities found,2228,35.59,33.63,37.6,9.07,55.34,0.0,0.0,0.0,100.0,0
+negative_correlate,3847002,pubtator:negative_correlate,pubtator,both entities found,2228,67.46,65.49,69.37,4.76,27.78,31.87,29.8,33.94,100.0,1225930
+negative_correlate,3847002,biolink:associated_with,alternative,both entities found,2228,55.48,53.4,57.53,7.45,37.07,19.88,17.54,22.23,100.0,764911
+negative_correlate,3847002,qualified:decreases_activity_or_abundance_of,alternative,both entities found,2228,50.18,48.1,52.25,5.43,44.39,14.59,12.24,16.94,100.0,561165
+negative_correlate,3847002,biolink:correlated_with,alternative,both entities found,2228,7.27,6.26,8.42,5.79,86.94,-28.32,-30.31,-26.33,100.0,-1089523
+negative_correlate,3847002,biolink:related_to,baseline,both entities found,2228,91.97,90.76,93.02,3.9,4.13,56.37,54.19,58.55,100.0,2168687
+positive_correlate,3271633,biolink:positively_correlated_with,current,both entities found,2238,47.14,45.08,49.21,10.55,42.31,0.0,0.0,0.0,100.0,0
+positive_correlate,3271633,pubtator:positive_correlate,pubtator,both entities found,2238,70.33,68.4,72.19,5.5,24.17,23.19,21.23,25.15,100.0,758703
+positive_correlate,3271633,biolink:associated_with,alternative,both entities found,2238,69.39,67.45,71.27,9.12,21.49,22.25,19.99,24.51,100.0,728004
+positive_correlate,3271633,qualified:increases_activity_or_abundance_of,alternative,both entities found,2238,47.94,45.88,50.02,5.94,46.11,0.8,-1.58,3.19,100.0,26313
+positive_correlate,3271633,biolink:correlated_with,alternative,both entities found,2238,13.85,12.48,15.34,8.67,77.48,-33.29,-35.46,-31.12,100.0,-1089082
+positive_correlate,3271633,biolink:related_to,baseline,both entities found,2238,93.61,92.52,94.55,3.22,3.17,46.47,44.3,48.64,100.0,1520330
+cause,2916486,biolink:causes,current,both entities found,1690,51.95,49.57,54.33,21.66,26.39,0.0,0.0,0.0,100.0,0
+cause,2916486,pubtator:cause,pubtator,both entities found,1690,55.03,52.65,57.39,17.22,27.75,3.08,1.27,4.88,100.0,89738
+cause,2916486,biolink:associated_with_increased_likelihood_of,alternative,both entities found,1690,66.27,63.98,68.49,13.85,19.88,14.32,11.93,16.71,100.0,417627
+cause,2916486,biolink:contributes_to,alternative,both entities found,1690,61.72,59.37,64.0,16.39,21.89,9.76,7.72,11.8,100.0,284746
+cause,2916486,biolink:has_adverse_event,alternative,both entities found,1618,59.46,57.04,61.82,14.83,25.71,7.48,5.28,9.67,96.28,209992
+cause,2916486,biolink:related_to,baseline,both entities found,1690,83.08,81.21,84.79,9.59,7.34,31.12,28.47,33.78,100.0,907735
+stimulate,718673,biolink:positively_correlated_with,current,both entities found,1286,73.56,71.08,75.9,9.25,17.19,0.0,0.0,0.0,100.0,0
+stimulate,718673,pubtator:stimulate,pubtator,both entities found,1286,73.95,71.48,76.28,3.27,22.78,0.39,-1.76,2.54,100.0,2794
+stimulate,718673,biolink:condition_associated_with_gene,alternative,both entities found,1286,90.36,88.62,91.85,3.73,5.91,16.8,14.32,19.27,100.0,120710
+stimulate,718673,biolink:associated_with,alternative,both entities found,1286,84.76,82.69,86.62,5.91,9.33,11.2,8.9,13.5,100.0,80473
+stimulate,718673,qualified:increases_activity_or_abundance_of,alternative,both entities found,1286,44.56,41.86,47.29,21.7,33.75,-29.0,-32.0,-26.01,100.0,-208449
+stimulate,718673,biolink:related_to,baseline,both entities found,1286,91.68,90.04,93.07,3.65,4.67,18.12,15.64,20.6,100.0,130211
+inhibit,562069,biolink:negatively_correlated_with,current,both entities found,940,51.06,47.87,54.25,11.81,37.13,0.0,0.0,0.0,100.0,0
+inhibit,562069,pubtator:inhibit,pubtator,both entities found,940,45.0,41.85,48.19,3.4,51.6,-6.06,-8.76,-3.36,100.0,-34083
+inhibit,562069,biolink:condition_associated_with_gene,alternative,both entities found,940,88.62,86.43,90.49,4.36,7.02,37.55,34.25,40.85,100.0,211075
+inhibit,562069,biolink:associated_with,alternative,both entities found,940,74.04,71.15,76.74,8.3,17.66,22.98,19.76,26.2,100.0,129156
+inhibit,562069,qualified:decreases_activity_or_abundance_of,alternative,both entities found,940,30.53,27.67,33.55,13.09,56.38,-20.53,-23.66,-17.4,100.0,-115404
+inhibit,562069,biolink:related_to,baseline,both entities found,940,92.02,90.11,93.59,4.26,3.72,40.96,37.55,44.37,100.0,230209
+interact,248976,biolink:physically_interacts_with,current,both entities found,2059,63.23,61.13,65.29,7.09,29.67,0.0,0.0,0.0,100.0,0
+interact,248976,pubtator:interact,pubtator,both entities found,2059,69.11,67.08,71.07,5.59,25.3,5.88,4.54,7.21,100.0,14631
+interact,248976,biolink:interacts_with,alternative,both entities found,2059,80.72,78.96,82.37,5.1,14.18,17.48,15.66,19.31,100.0,43532
+interact,248976,biolink:directly_physically_interacts_with,alternative,both entities found,2059,59.06,56.92,61.16,7.43,33.51,-4.18,-5.45,-2.91,100.0,-10399
+interact,248976,biolink:affects,alternative,both entities found,2059,40.31,38.21,42.45,13.31,46.38,-22.92,-25.41,-20.44,100.0,-57075
+interact,248976,biolink:related_to,baseline,both entities found,2059,92.47,91.25,93.53,2.62,4.91,29.24,27.14,31.34,100.0,72794
+drug_interact,7231,biolink:pharmacologically_interacts_with,current,both entities found,2391,26.31,24.58,28.11,6.11,67.59,0.0,0.0,0.0,100.0,0
+drug_interact,7231,pubtator:drug_interact,pubtator,both entities found,2391,17.52,16.05,19.1,4.77,77.71,-8.78,-10.28,-7.28,100.0,-635
+drug_interact,7231,biolink:interacts_with,alternative,both entities found,2391,87.95,86.59,89.2,2.68,9.37,61.65,59.65,63.64,100.0,4458
+drug_interact,7231,biolink:associated_with,alternative,both entities found,2391,41.78,39.82,43.77,8.28,49.94,15.47,13.3,17.65,100.0,1119
+drug_interact,7231,biolink:related_to,baseline,both entities found,2391,97.45,96.74,98.01,0.67,1.88,71.14,69.3,72.98,100.0,5144

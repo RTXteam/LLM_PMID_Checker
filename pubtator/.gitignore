@@ -12,3 +12,4 @@ NCBI_key.txt
 /results/judge_check/
 /results/tables/votes_per_pair.csv
 __pycache__/
+/results/figures/

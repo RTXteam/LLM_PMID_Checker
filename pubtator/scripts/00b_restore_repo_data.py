@@ -61,6 +61,8 @@ for f in glob.glob(f"{ROOT}/sample/judge_check/*"):
 
 label = dict(zip(entities.id, entities.name))
 for path in sorted(glob.glob(f"{ROOT}/verdicts/*.parquet")):
+    if os.path.basename(path) == "predicates.parquet":
+        continue  # the predicate experiment is restored below, not as a model
     model = os.path.basename(path)[:-8]
     prefix = "" if model == "gpt-oss" else f"models/{model}/"
     for (run,) in con.execute(f"SELECT DISTINCT run FROM '{path}' ORDER BY run").fetchall():
@@ -76,8 +78,27 @@ for path in sorted(glob.glob(f"{ROOT}/verdicts/*.parquet")):
             d.to_sql("evaluations", db, index=False)
 for path in sorted(glob.glob(f"{ROOT}/verdicts/labeled*.csv")):
     for run, d in pd.read_csv(path, dtype=str).groupby("run"):
-        out = f"{ROOT}/results/judge_check/{run}.db"
+        compared = os.path.basename(path) != "labeled.csv"
+        out = f"{ROOT}/results/judgments/models/{run}/labeled.db" if compared else f"{ROOT}/results/judge_check/{run}.db"
         if not os.path.exists(out):
+            os.makedirs(os.path.dirname(out), exist_ok=True)
             with sqlite3.connect(out) as db:
                 d.drop(columns="run").to_sql("evaluations", db, index=False)
+# predicate-mapping experiment: rebuild results/judgments/predicates/r01 and data/samples/predicate_arms.parquet
+pp, pv = f"{ROOT}/sample/predicate_arms.parquet", f"{ROOT}/verdicts/predicates.parquet"
+if os.path.exists(pp) and os.path.exists(pv):
+    if not os.path.exists(f"{S}/predicate_arms.parquet"):
+        shutil.copy(pp, f"{S}/predicate_arms.parquet")
+    folder = f"{ROOT}/results/judgments/predicates/r01"
+    if not glob.glob(f"{folder}/shard*.db"):
+        arms = pd.read_parquet(pp).reset_index().rename(columns={"index": "row"})
+        v = pd.read_parquet(pv)
+        d = v.merge(arms[["row", "subject_curie", "predicate", "object_curie", "PMID"]], on="row").sort_values("row")
+        for c in ("subject_mentioned", "object_mentioned"):
+            d[c] = d[c].map({True: "True", False: "False"})
+        d["predicted"] = (d.support == "yes").map({True: "True", False: "False"})
+        d["subject_name"], d["object_name"], d["reasoning"] = "", "", "(not kept in git)"
+        os.makedirs(folder, exist_ok=True)
+        with sqlite3.connect(f"{folder}/shard0.db") as db:
+            d.drop(columns="row").to_sql("evaluations", db, index=False)
 print("restored")

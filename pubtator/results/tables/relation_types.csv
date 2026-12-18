@@ -1,0 +1,17 @@
+predicate,relation,pairs,pairs_with_abstract
+biolink:causes,cause,3010251,2916486
+biolink:causes,(no match),142436,138025
+biolink:negatively_correlated_with,negative_correlate,3863991,3847002
+biolink:negatively_correlated_with,inhibit,563302,562069
+biolink:negatively_correlated_with,(no match),60874,60449
+biolink:pharmacologically_interacts_with,drug_interact,7232,7231
+biolink:pharmacologically_interacts_with,(no match),113,113
+biolink:physically_interacts_with,interact,249578,248976
+biolink:physically_interacts_with,(no match),911,911
+biolink:positively_correlated_with,positive_correlate,3279412,3271633
+biolink:positively_correlated_with,stimulate,720146,718673
+biolink:positively_correlated_with,(no match),47880,47761
+biolink:related_to,associate,16872542,16377669
+biolink:related_to,(no match),435688,417678
+biolink:treats_or_applied_or_studied_to_treat,treat,6587858,6358402
+biolink:treats_or_applied_or_studied_to_treat,(no match),446264,426160
